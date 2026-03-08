@@ -1,0 +1,4958 @@
+[
+  {
+    "name": "1401 Food Drink",
+    "slug": "1401-food-drink",
+    "file": "1401-food-drink.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Abdullah Kigili",
+    "slug": "abdullah-kigili",
+    "file": "abdullah-kigili.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Acar Kids",
+    "slug": "acar-kids",
+    "file": "acar-kids.jpg",
+    "category": "kids"
+  },
+  {
+    "name": "Addax",
+    "slug": "addax",
+    "file": "addax.png",
+    "category": "other"
+  },
+  {
+    "name": "Adidas Kids",
+    "slug": "adidas-kids",
+    "file": "adidas-kids.jpg",
+    "category": "sports"
+  },
+  {
+    "name": "Adidas",
+    "slug": "adidas",
+    "file": "adidas.png",
+    "category": "sports"
+  },
+  {
+    "name": "Adil Isik",
+    "slug": "adil-isik",
+    "file": "adil-isik.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Adl",
+    "slug": "adl",
+    "file": "adl.png",
+    "category": "other"
+  },
+  {
+    "name": "Adore Oyuncak",
+    "slug": "adore-oyuncak",
+    "file": "adore-oyuncak.png",
+    "category": "kids"
+  },
+  {
+    "name": "Adv",
+    "slug": "adv",
+    "file": "adv.png",
+    "category": "other"
+  },
+  {
+    "name": "Afacanlar Dunyasi",
+    "slug": "afacanlar-dunyasi",
+    "file": "afacanlar-dunyasi.png",
+    "category": "kids"
+  },
+  {
+    "name": "Afyon Lokum Atolyesi",
+    "slug": "afyon-lokum-atolyesi",
+    "file": "afyon-lokum-atolyesi.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Ahmet Arifoglu",
+    "slug": "ahmet-arifoglu",
+    "file": "ahmet-arifoglu.png",
+    "category": "other"
+  },
+  {
+    "name": "Akali",
+    "slug": "akali",
+    "file": "akali.png",
+    "category": "other"
+  },
+  {
+    "name": "Akasya Optik",
+    "slug": "akasya-optik",
+    "file": "akasya-optik.png",
+    "category": "optician"
+  },
+  {
+    "name": "Akbank Atm",
+    "slug": "akbank-atm",
+    "file": "akbank-atm.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Akbank",
+    "slug": "akbank",
+    "file": "akbank.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Aker",
+    "slug": "aker",
+    "file": "aker.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Akgunler",
+    "slug": "akgunler",
+    "file": "akgunler.png",
+    "category": "other"
+  },
+  {
+    "name": "Alacati Muhallebici",
+    "slug": "alacati-muhallebici",
+    "file": "alacati-muhallebici.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Alacati Muhallebicisi",
+    "slug": "alacati-muhallebicisi",
+    "file": "alacati-muhallebicisi.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Aldo",
+    "slug": "aldo",
+    "file": "aldo.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Alissa",
+    "slug": "alissa",
+    "file": "alissa.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Alix Avien",
+    "slug": "alix-avien",
+    "file": "alix-avien.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Allcar",
+    "slug": "allcar",
+    "file": "allcar.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Allday",
+    "slug": "allday",
+    "file": "allday.jpg",
+    "category": "supermarket"
+  },
+  {
+    "name": "Altinbas",
+    "slug": "altinbas",
+    "file": "altinbas.png",
+    "category": "jewelry"
+  },
+  {
+    "name": "Altinyildiz Classics",
+    "slug": "altinyildiz-classics",
+    "file": "altinyildiz-classics.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Altinyildiz",
+    "slug": "altinyildiz",
+    "file": "altinyildiz.webp",
+    "category": "fashion"
+  },
+  {
+    "name": "Ambar Giyim",
+    "slug": "ambar-giyim",
+    "file": "ambar-giyim.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Ambar",
+    "slug": "ambar",
+    "file": "ambar.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Ametist",
+    "slug": "ametist",
+    "file": "ametist.png",
+    "category": "other"
+  },
+  {
+    "name": "Anadolu Atesi Dans Okulu",
+    "slug": "anadolu-atesi-dans-okulu",
+    "file": "anadolu-atesi-dans-okulu.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Anadolu Atesi",
+    "slug": "anadolu-atesi",
+    "file": "anadolu-atesi.png",
+    "category": "other"
+  },
+  {
+    "name": "Arby S",
+    "slug": "arby-s",
+    "file": "arby-s.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Arbys",
+    "slug": "arbys",
+    "file": "arbys.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Arcelik",
+    "slug": "arcelik",
+    "file": "arcelik.png",
+    "category": "electronics"
+  },
+  {
+    "name": "Arifoglu",
+    "slug": "arifoglu",
+    "file": "arifoglu.png",
+    "category": "other"
+  },
+  {
+    "name": "Aris Pirlanta",
+    "slug": "aris-pirlanta",
+    "file": "aris-pirlanta.png",
+    "category": "jewelry"
+  },
+  {
+    "name": "Aris",
+    "slug": "aris",
+    "file": "aris.webp",
+    "category": "jewelry"
+  },
+  {
+    "name": "Armagan Giyim",
+    "slug": "armagan-giyim",
+    "file": "armagan-giyim.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Armagan",
+    "slug": "armagan",
+    "file": "armagan.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Armalife",
+    "slug": "armalife",
+    "file": "armalife.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Armani Exchange",
+    "slug": "armani-exchange",
+    "file": "armani-exchange.png",
+    "category": "other"
+  },
+  {
+    "name": "Armine Trend",
+    "slug": "armine-trend",
+    "file": "armine-trend.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Armine",
+    "slug": "armine",
+    "file": "armine.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Asics",
+    "slug": "asics",
+    "file": "asics.png",
+    "category": "sports"
+  },
+  {
+    "name": "Asra Pirlanta",
+    "slug": "asra-pirlanta",
+    "file": "asra-pirlanta.png",
+    "category": "jewelry"
+  },
+  {
+    "name": "Atasay",
+    "slug": "atasay",
+    "file": "atasay.png",
+    "category": "jewelry"
+  },
+  {
+    "name": "Atasun Optik",
+    "slug": "atasun-optik",
+    "file": "atasun-optik.jpg",
+    "category": "optician"
+  },
+  {
+    "name": "Atelier Rebul",
+    "slug": "atelier-rebul",
+    "file": "atelier-rebul.png",
+    "category": "other"
+  },
+  {
+    "name": "Atlantis Bowling",
+    "slug": "atlantis-bowling",
+    "file": "atlantis-bowling.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Avon",
+    "slug": "avon",
+    "file": "avon.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Avsar Tantuni",
+    "slug": "avsar-tantuni",
+    "file": "avsar-tantuni.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Avva",
+    "slug": "avva",
+    "file": "avva.png",
+    "category": "other"
+  },
+  {
+    "name": "Ayakkabi Dunyasi",
+    "slug": "ayakkabi-dunyasi",
+    "file": "ayakkabi-dunyasi.png",
+    "category": "other"
+  },
+  {
+    "name": "B G Store",
+    "slug": "b-g-store",
+    "file": "b-g-store.png",
+    "category": "other"
+  },
+  {
+    "name": "B G",
+    "slug": "b-g",
+    "file": "b-g.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Bad Bear",
+    "slug": "bad-bear",
+    "file": "bad-bear.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Bambi",
+    "slug": "bambi",
+    "file": "bambi.png",
+    "category": "other"
+  },
+  {
+    "name": "Baqa",
+    "slug": "baqa",
+    "file": "baqa.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Bargello",
+    "slug": "bargello",
+    "file": "bargello.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Baroni Diamond",
+    "slug": "baroni-diamond",
+    "file": "baroni-diamond.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Barrels And Oil",
+    "slug": "barrels-and-oil",
+    "file": "barrels-and-oil.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Barrels Oil",
+    "slug": "barrels-oil",
+    "file": "barrels-oil.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Basak Lostra",
+    "slug": "basak-lostra",
+    "file": "basak-lostra.png",
+    "category": "other"
+  },
+  {
+    "name": "Bath Body Works",
+    "slug": "bath-body-works",
+    "file": "bath-body-works.png",
+    "category": "other"
+  },
+  {
+    "name": "Bay Doner",
+    "slug": "bay-doner",
+    "file": "bay-doner.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Baydoner",
+    "slug": "baydoner",
+    "file": "baydoner.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Beko",
+    "slug": "beko",
+    "file": "beko.png",
+    "category": "electronics"
+  },
+  {
+    "name": "Bella Maison",
+    "slug": "bella-maison",
+    "file": "bella-maison.png",
+    "category": "other"
+  },
+  {
+    "name": "Benetton",
+    "slug": "benetton",
+    "file": "benetton.png",
+    "category": "other"
+  },
+  {
+    "name": "Bereket Doner",
+    "slug": "bereket-doner",
+    "file": "bereket-doner.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Bershka",
+    "slug": "bershka",
+    "file": "bershka.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Besiktas Jk",
+    "slug": "besiktas-jk",
+    "file": "besiktas-jk.png",
+    "category": "other"
+  },
+  {
+    "name": "Besiktas Kartal Yuvasi",
+    "slug": "besiktas-kartal-yuvasi",
+    "file": "besiktas-kartal-yuvasi.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Beyaz Firin",
+    "slug": "beyaz-firin",
+    "file": "beyaz-firin.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Beymen Beauty",
+    "slug": "beymen-beauty",
+    "file": "beymen-beauty.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Beymen Business",
+    "slug": "beymen-business",
+    "file": "beymen-business.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Beymen Club",
+    "slug": "beymen-club",
+    "file": "beymen-club.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Beymen",
+    "slug": "beymen",
+    "file": "beymen.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Biblos Doviz",
+    "slug": "biblos-doviz",
+    "file": "biblos-doviz.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Big Baker",
+    "slug": "big-baker",
+    "file": "big-baker.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Big Chef S",
+    "slug": "big-chef-s",
+    "file": "big-chef-s.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Big Chefs",
+    "slug": "big-chefs",
+    "file": "big-chefs.png",
+    "category": "other"
+  },
+  {
+    "name": "Bilik Deri",
+    "slug": "bilik-deri",
+    "file": "bilik-deri.png",
+    "category": "other"
+  },
+  {
+    "name": "Bingo Tobacco",
+    "slug": "bingo-tobacco",
+    "file": "bingo-tobacco.png",
+    "category": "other"
+  },
+  {
+    "name": "Birelin",
+    "slug": "birelin",
+    "file": "birelin.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Bisse",
+    "slug": "bisse",
+    "file": "bisse.png",
+    "category": "other"
+  },
+  {
+    "name": "Blackbork",
+    "slug": "blackbork",
+    "file": "blackbork.png",
+    "category": "other"
+  },
+  {
+    "name": "Blackspade",
+    "slug": "blackspade",
+    "file": "blackspade.png",
+    "category": "other"
+  },
+  {
+    "name": "Blue Diamond",
+    "slug": "blue-diamond",
+    "file": "blue-diamond.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Blue Monkey",
+    "slug": "blue-monkey",
+    "file": "blue-monkey.png",
+    "category": "other"
+  },
+  {
+    "name": "Bluemint",
+    "slug": "bluemint",
+    "file": "bluemint.png",
+    "category": "other"
+  },
+  {
+    "name": "Boble Bubble Tea",
+    "slug": "boble-bubble-tea",
+    "file": "boble-bubble-tea.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Bodrum Manti",
+    "slug": "bodrum-manti",
+    "file": "bodrum-manti.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Bombty",
+    "slug": "bombty",
+    "file": "bombty.png",
+    "category": "other"
+  },
+  {
+    "name": "Bonitas",
+    "slug": "bonitas",
+    "file": "bonitas.png",
+    "category": "other"
+  },
+  {
+    "name": "Bosch",
+    "slug": "bosch",
+    "file": "bosch.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Boss Oto Yikama",
+    "slug": "boss-oto-yikama",
+    "file": "boss-oto-yikama.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Boston Donuts",
+    "slug": "boston-donuts",
+    "file": "boston-donuts.png",
+    "category": "other"
+  },
+  {
+    "name": "Boyner Dynamic",
+    "slug": "boyner-dynamic",
+    "file": "boyner-dynamic.png",
+    "category": "other"
+  },
+  {
+    "name": "Boyner",
+    "slug": "boyner",
+    "file": "boyner.png",
+    "category": "other"
+  },
+  {
+    "name": "Bramble",
+    "slug": "bramble",
+    "file": "bramble.png",
+    "category": "other"
+  },
+  {
+    "name": "Brand Eyes Optik",
+    "slug": "brand-eyes-optik",
+    "file": "brand-eyes-optik.png",
+    "category": "optician"
+  },
+  {
+    "name": "Brandy S",
+    "slug": "brandy-s",
+    "file": "brandy-s.png",
+    "category": "other"
+  },
+  {
+    "name": "Brandys Base",
+    "slug": "brandys-base",
+    "file": "brandys-base.png",
+    "category": "other"
+  },
+  {
+    "name": "Brokers Coffee",
+    "slug": "brokers-coffee",
+    "file": "brokers-coffee.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Bronco",
+    "slug": "bronco",
+    "file": "bronco.png",
+    "category": "other"
+  },
+  {
+    "name": "Brooks Brothers",
+    "slug": "brooks-brothers",
+    "file": "brooks-brothers.png",
+    "category": "other"
+  },
+  {
+    "name": "Btm",
+    "slug": "btm",
+    "file": "btm.png",
+    "category": "other"
+  },
+  {
+    "name": "Burger House",
+    "slug": "burger-house",
+    "file": "burger-house.jpg",
+    "category": "food-drink"
+  },
+  {
+    "name": "Burger King",
+    "slug": "burger-king",
+    "file": "burger-king.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Burger Yiyelim",
+    "slug": "burger-yiyelim",
+    "file": "burger-yiyelim.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Bursa Kebap Evi",
+    "slug": "bursa-kebap-evi",
+    "file": "bursa-kebap-evi.png",
+    "category": "other"
+  },
+  {
+    "name": "Bursa Oto Yikama",
+    "slug": "bursa-oto-yikama",
+    "file": "bursa-oto-yikama.webp",
+    "category": "other"
+  },
+  {
+    "name": "By Desange Coiffeur",
+    "slug": "by-desange-coiffeur",
+    "file": "by-desange-coiffeur.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Cacharel",
+    "slug": "cacharel",
+    "file": "cacharel.png",
+    "category": "other"
+  },
+  {
+    "name": "Caffe Nero",
+    "slug": "caffe-nero",
+    "file": "caffe-nero.jpg",
+    "category": "food-drink"
+  },
+  {
+    "name": "Calvin Klein",
+    "slug": "calvin-klein",
+    "file": "calvin-klein.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Calzedonia Intimissimi",
+    "slug": "calzedonia-intimissimi",
+    "file": "calzedonia-intimissimi.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Calzedonia",
+    "slug": "calzedonia",
+    "file": "calzedonia.png",
+    "category": "other"
+  },
+  {
+    "name": "Camper",
+    "slug": "camper",
+    "file": "camper.png",
+    "category": "other"
+  },
+  {
+    "name": "Caribou Coffee",
+    "slug": "caribou-coffee",
+    "file": "caribou-coffee.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Carl S Jr",
+    "slug": "carl-s-jr",
+    "file": "carl-s-jr.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Cashmerium",
+    "slug": "cashmerium",
+    "file": "cashmerium.png",
+    "category": "other"
+  },
+  {
+    "name": "Caytaze",
+    "slug": "caytaze",
+    "file": "caytaze.webp",
+    "category": "other"
+  },
+  {
+    "name": "Ced Go Oyun Atolyesi",
+    "slug": "ced-go-oyun-atolyesi",
+    "file": "ced-go-oyun-atolyesi.jpg",
+    "category": "food-drink"
+  },
+  {
+    "name": "Ced Go",
+    "slug": "ced-go",
+    "file": "ced-go.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Cengiz Inler",
+    "slug": "cengiz-inler",
+    "file": "cengiz-inler.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Cengiz Optik",
+    "slug": "cengiz-optik",
+    "file": "cengiz-optik.jpg",
+    "category": "optician"
+  },
+  {
+    "name": "Cepax",
+    "slug": "cepax",
+    "file": "cepax.png",
+    "category": "other"
+  },
+  {
+    "name": "Chakra",
+    "slug": "chakra",
+    "file": "chakra.png",
+    "category": "other"
+  },
+  {
+    "name": "Champion",
+    "slug": "champion",
+    "file": "champion.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Chef Co",
+    "slug": "chef-co",
+    "file": "chef-co.png",
+    "category": "other"
+  },
+  {
+    "name": "Chicco",
+    "slug": "chicco",
+    "file": "chicco.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Choc Nette",
+    "slug": "choc-nette",
+    "file": "choc-nette.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Chocnette",
+    "slug": "chocnette",
+    "file": "chocnette.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Chonette",
+    "slug": "chonette",
+    "file": "chonette.png",
+    "category": "other"
+  },
+  {
+    "name": "Cicek Izgara",
+    "slug": "cicek-izgara",
+    "file": "cicek-izgara.png",
+    "category": "other"
+  },
+  {
+    "name": "Cift Geyik Karaca",
+    "slug": "cift-geyik-karaca",
+    "file": "cift-geyik-karaca.png",
+    "category": "other"
+  },
+  {
+    "name": "Cilek Konsept",
+    "slug": "cilek-konsept",
+    "file": "cilek-konsept.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Cinetech",
+    "slug": "cinetech",
+    "file": "cinetech.png",
+    "category": "electronics"
+  },
+  {
+    "name": "Cinnabon",
+    "slug": "cinnabon",
+    "file": "cinnabon.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Civil",
+    "slug": "civil",
+    "file": "civil.png",
+    "category": "other"
+  },
+  {
+    "name": "Clean Express Kuru Temizleme",
+    "slug": "clean-express-kuru-temizleme",
+    "file": "clean-express-kuru-temizleme.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Club Beymen",
+    "slug": "club-beymen",
+    "file": "club-beymen.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Coffee Works Co",
+    "slug": "coffee-works-co",
+    "file": "coffee-works-co.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Coffy",
+    "slug": "coffy",
+    "file": "coffy.png",
+    "category": "other"
+  },
+  {
+    "name": "Cold Stone Creamery",
+    "slug": "cold-stone-creamery",
+    "file": "cold-stone-creamery.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Colin S",
+    "slug": "colin-s",
+    "file": "colin-s.png",
+    "category": "other"
+  },
+  {
+    "name": "Columbia",
+    "slug": "columbia",
+    "file": "columbia.png",
+    "category": "sports"
+  },
+  {
+    "name": "Converse",
+    "slug": "converse",
+    "file": "converse.png",
+    "category": "other"
+  },
+  {
+    "name": "Cook Berry",
+    "slug": "cook-berry",
+    "file": "cook-berry.png",
+    "category": "other"
+  },
+  {
+    "name": "Cook Shop",
+    "slug": "cook-shop",
+    "file": "cook-shop.png",
+    "category": "other"
+  },
+  {
+    "name": "Cremeria Milano",
+    "slug": "cremeria-milano",
+    "file": "cremeria-milano.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Crocs",
+    "slug": "crocs",
+    "file": "crocs.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Crystalia",
+    "slug": "crystalia",
+    "file": "crystalia.png",
+    "category": "other"
+  },
+  {
+    "name": "D Diamond",
+    "slug": "d-diamond",
+    "file": "d-diamond.png",
+    "category": "other"
+  },
+  {
+    "name": "D Erol",
+    "slug": "d-erol",
+    "file": "d-erol.jpg",
+    "category": "other"
+  },
+  {
+    "name": "D P Parfum",
+    "slug": "d-p-parfum",
+    "file": "d-p-parfum.jpg",
+    "category": "beauty"
+  },
+  {
+    "name": "D R",
+    "slug": "d-r",
+    "file": "d-r.png",
+    "category": "other"
+  },
+  {
+    "name": "D S Damat",
+    "slug": "d-s-damat",
+    "file": "d-s-damat.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Dagi",
+    "slug": "dagi",
+    "file": "dagi.png",
+    "category": "other"
+  },
+  {
+    "name": "Damat Tween",
+    "slug": "damat-tween",
+    "file": "damat-tween.png",
+    "category": "other"
+  },
+  {
+    "name": "David Walker",
+    "slug": "david-walker",
+    "file": "david-walker.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Decathlon",
+    "slug": "decathlon",
+    "file": "decathlon.png",
+    "category": "sports"
+  },
+  {
+    "name": "Deercase",
+    "slug": "deercase",
+    "file": "deercase.png",
+    "category": "other"
+  },
+  {
+    "name": "Defacto Fit",
+    "slug": "defacto-fit",
+    "file": "defacto-fit.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Defacto",
+    "slug": "defacto",
+    "file": "defacto.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Deichmann",
+    "slug": "deichmann",
+    "file": "deichmann.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Denizbank Atm",
+    "slug": "denizbank-atm",
+    "file": "denizbank-atm.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Denizbank",
+    "slug": "denizbank",
+    "file": "denizbank.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Deriden",
+    "slug": "deriden",
+    "file": "deriden.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Derimod",
+    "slug": "derimod",
+    "file": "derimod.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Desa",
+    "slug": "desa",
+    "file": "desa.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Digi Zoo",
+    "slug": "digi-zoo",
+    "file": "digi-zoo.png",
+    "category": "other"
+  },
+  {
+    "name": "Divarese",
+    "slug": "divarese",
+    "file": "divarese.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Dogalmarkt",
+    "slug": "dogalmarkt",
+    "file": "dogalmarkt.png",
+    "category": "other"
+  },
+  {
+    "name": "Dogtas Exclusive",
+    "slug": "dogtas-exclusive",
+    "file": "dogtas-exclusive.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Dogtas",
+    "slug": "dogtas",
+    "file": "dogtas.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Doremusic",
+    "slug": "doremusic",
+    "file": "doremusic.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Doyuyo",
+    "slug": "doyuyo",
+    "file": "doyuyo.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Dr Ulas Guvenc Muayenehanesi",
+    "slug": "dr-ulas-guvenc-muayenehanesi",
+    "file": "dr-ulas-guvenc-muayenehanesi.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Dry Center",
+    "slug": "dry-center",
+    "file": "dry-center.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Dry Corner",
+    "slug": "dry-corner",
+    "file": "dry-corner.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Ds Damat Tween",
+    "slug": "ds-damat-tween",
+    "file": "ds-damat-tween.png",
+    "category": "other"
+  },
+  {
+    "name": "Ds Damat",
+    "slug": "ds-damat",
+    "file": "ds-damat.png",
+    "category": "other"
+  },
+  {
+    "name": "Dsg Outlet",
+    "slug": "dsg-outlet",
+    "file": "dsg-outlet.png",
+    "category": "other"
+  },
+  {
+    "name": "Dufy",
+    "slug": "dufy",
+    "file": "dufy.png",
+    "category": "other"
+  },
+  {
+    "name": "Durumle",
+    "slug": "durumle",
+    "file": "durumle.png",
+    "category": "other"
+  },
+  {
+    "name": "Dyson",
+    "slug": "dyson",
+    "file": "dyson.jpg",
+    "category": "other"
+  },
+  {
+    "name": "E Bebek",
+    "slug": "e-bebek",
+    "file": "e-bebek.jpg",
+    "category": "kids"
+  },
+  {
+    "name": "Easy Point",
+    "slug": "easy-point",
+    "file": "easy-point.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Ebebek",
+    "slug": "ebebek",
+    "file": "ebebek.jpg",
+    "category": "kids"
+  },
+  {
+    "name": "Ecco",
+    "slug": "ecco",
+    "file": "ecco.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Ecrou",
+    "slug": "ecrou",
+    "file": "ecrou.png",
+    "category": "other"
+  },
+  {
+    "name": "Eczane Ipek Birer",
+    "slug": "eczane-ipek-birer",
+    "file": "eczane-ipek-birer.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Eczane Moi",
+    "slug": "eczane-moi",
+    "file": "eczane-moi.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Eczane",
+    "slug": "eczane",
+    "file": "eczane.png",
+    "category": "other"
+  },
+  {
+    "name": "Efor",
+    "slug": "efor",
+    "file": "efor.png",
+    "category": "other"
+  },
+  {
+    "name": "Eglenjoy",
+    "slug": "eglenjoy",
+    "file": "eglenjoy.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Ekol",
+    "slug": "ekol",
+    "file": "ekol.png",
+    "category": "other"
+  },
+  {
+    "name": "Elegance Optik",
+    "slug": "elegance-optik",
+    "file": "elegance-optik.png",
+    "category": "optician"
+  },
+  {
+    "name": "Elit Optik",
+    "slug": "elit-optik",
+    "file": "elit-optik.jpg",
+    "category": "optician"
+  },
+  {
+    "name": "Elitte Natural",
+    "slug": "elitte-natural",
+    "file": "elitte-natural.png",
+    "category": "other"
+  },
+  {
+    "name": "Elle",
+    "slug": "elle",
+    "file": "elle.png",
+    "category": "other"
+  },
+  {
+    "name": "Emo Optik",
+    "slug": "emo-optik",
+    "file": "emo-optik.png",
+    "category": "optician"
+  },
+  {
+    "name": "Emporio Armani",
+    "slug": "emporio-armani",
+    "file": "emporio-armani.png",
+    "category": "other"
+  },
+  {
+    "name": "Emsan",
+    "slug": "emsan",
+    "file": "emsan.jpg",
+    "category": "other"
+  },
+  {
+    "name": "En Plus",
+    "slug": "en-plus",
+    "file": "en-plus.png",
+    "category": "other"
+  },
+  {
+    "name": "Endless",
+    "slug": "endless",
+    "file": "endless.png",
+    "category": "other"
+  },
+  {
+    "name": "English Home",
+    "slug": "english-home",
+    "file": "english-home.png",
+    "category": "home"
+  },
+  {
+    "name": "Enkumpir",
+    "slug": "enkumpir",
+    "file": "enkumpir.png",
+    "category": "other"
+  },
+  {
+    "name": "Enplus",
+    "slug": "enplus",
+    "file": "enplus.png",
+    "category": "other"
+  },
+  {
+    "name": "Espressolab",
+    "slug": "espressolab",
+    "file": "espressolab.png",
+    "category": "other"
+  },
+  {
+    "name": "Etebal",
+    "slug": "etebal",
+    "file": "etebal.png",
+    "category": "other"
+  },
+  {
+    "name": "Ets Tur",
+    "slug": "ets-tur",
+    "file": "ets-tur.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Ets",
+    "slug": "ets",
+    "file": "ets.webp",
+    "category": "other"
+  },
+  {
+    "name": "Etstur",
+    "slug": "etstur",
+    "file": "etstur.png",
+    "category": "other"
+  },
+  {
+    "name": "Euromoda",
+    "slug": "euromoda",
+    "file": "euromoda.png",
+    "category": "other"
+  },
+  {
+    "name": "Eve Shop",
+    "slug": "eve-shop",
+    "file": "eve-shop.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Eve",
+    "slug": "eve",
+    "file": "eve.webp",
+    "category": "other"
+  },
+  {
+    "name": "Exchange Office",
+    "slug": "exchange-office",
+    "file": "exchange-office.png",
+    "category": "other"
+  },
+  {
+    "name": "Exxe Selection Pop Up",
+    "slug": "exxe-selection-pop-up",
+    "file": "exxe-selection-pop-up.png",
+    "category": "other"
+  },
+  {
+    "name": "Exxe Selection",
+    "slug": "exxe-selection",
+    "file": "exxe-selection.png",
+    "category": "other"
+  },
+  {
+    "name": "Exxe Shoes",
+    "slug": "exxe-shoes",
+    "file": "exxe-shoes.webp",
+    "category": "other"
+  },
+  {
+    "name": "Faik Sonmez",
+    "slug": "faik-sonmez",
+    "file": "faik-sonmez.png",
+    "category": "other"
+  },
+  {
+    "name": "Fairy Land",
+    "slug": "fairy-land",
+    "file": "fairy-land.png",
+    "category": "other"
+  },
+  {
+    "name": "Fakir",
+    "slug": "fakir",
+    "file": "fakir.png",
+    "category": "other"
+  },
+  {
+    "name": "Fancy Kuafor",
+    "slug": "fancy-kuafor",
+    "file": "fancy-kuafor.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Faruk Gulluoglu",
+    "slug": "faruk-gulluoglu",
+    "file": "faruk-gulluoglu.png",
+    "category": "other"
+  },
+  {
+    "name": "Fast Spor",
+    "slug": "fast-spor",
+    "file": "fast-spor.png",
+    "category": "sports"
+  },
+  {
+    "name": "Fauchon",
+    "slug": "fauchon",
+    "file": "fauchon.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Favori Kuyumculuk",
+    "slug": "favori-kuyumculuk",
+    "file": "favori-kuyumculuk.jpg",
+    "category": "jewelry"
+  },
+  {
+    "name": "Fenerium",
+    "slug": "fenerium",
+    "file": "fenerium.png",
+    "category": "other"
+  },
+  {
+    "name": "Fenn Optik",
+    "slug": "fenn-optik",
+    "file": "fenn-optik.png",
+    "category": "optician"
+  },
+  {
+    "name": "Feu De Elu Pera Caddesi",
+    "slug": "feu-de-elu-pera-caddesi",
+    "file": "feu-de-elu-pera-caddesi.png",
+    "category": "other"
+  },
+  {
+    "name": "Fin Spor",
+    "slug": "fin-spor",
+    "file": "fin-spor.jpg",
+    "category": "sports"
+  },
+  {
+    "name": "Firin Sanati",
+    "slug": "firin-sanati",
+    "file": "firin-sanati.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Fistikoglu Kuruyemis",
+    "slug": "fistikoglu-kuruyemis",
+    "file": "fistikoglu-kuruyemis.png",
+    "category": "other"
+  },
+  {
+    "name": "Fit Style",
+    "slug": "fit-style",
+    "file": "fit-style.png",
+    "category": "other"
+  },
+  {
+    "name": "Fizyoworld",
+    "slug": "fizyoworld",
+    "file": "fizyoworld.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Flo",
+    "slug": "flo",
+    "file": "flo.png",
+    "category": "other"
+  },
+  {
+    "name": "Flormar",
+    "slug": "flormar",
+    "file": "flormar.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Flower",
+    "slug": "flower",
+    "file": "flower.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Flying Tiger Copenhagen",
+    "slug": "flying-tiger-copenhagen",
+    "file": "flying-tiger-copenhagen.png",
+    "category": "other"
+  },
+  {
+    "name": "Flyzone Coffee",
+    "slug": "flyzone-coffee",
+    "file": "flyzone-coffee.jpg",
+    "category": "food-drink"
+  },
+  {
+    "name": "Flyzone Oyun Alani",
+    "slug": "flyzone-oyun-alani",
+    "file": "flyzone-oyun-alani.png",
+    "category": "other"
+  },
+  {
+    "name": "Flyzone",
+    "slug": "flyzone",
+    "file": "flyzone.png",
+    "category": "other"
+  },
+  {
+    "name": "Fon Moda",
+    "slug": "fon-moda",
+    "file": "fon-moda.png",
+    "category": "other"
+  },
+  {
+    "name": "Fonaks",
+    "slug": "fonaks",
+    "file": "fonaks.png",
+    "category": "other"
+  },
+  {
+    "name": "Forcell",
+    "slug": "forcell",
+    "file": "forcell.png",
+    "category": "other"
+  },
+  {
+    "name": "Formenti",
+    "slug": "formenti",
+    "file": "formenti.png",
+    "category": "other"
+  },
+  {
+    "name": "Frederic Patric Parfum",
+    "slug": "frederic-patric-parfum",
+    "file": "frederic-patric-parfum.jpg",
+    "category": "beauty"
+  },
+  {
+    "name": "G Lingerie Man",
+    "slug": "g-lingerie-man",
+    "file": "g-lingerie-man.jpg",
+    "category": "other"
+  },
+  {
+    "name": "G Lingerie",
+    "slug": "g-lingerie",
+    "file": "g-lingerie.png",
+    "category": "other"
+  },
+  {
+    "name": "G Shock Casio",
+    "slug": "g-shock-casio",
+    "file": "g-shock-casio.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Gallery Crystal",
+    "slug": "gallery-crystal",
+    "file": "gallery-crystal.png",
+    "category": "other"
+  },
+  {
+    "name": "Gant",
+    "slug": "gant",
+    "file": "gant.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Gap Kids",
+    "slug": "gap-kids",
+    "file": "gap-kids.png",
+    "category": "kids"
+  },
+  {
+    "name": "Garanti Bbva Atm",
+    "slug": "garanti-bbva-atm",
+    "file": "garanti-bbva-atm.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Garanti",
+    "slug": "garanti",
+    "file": "garanti.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Ghisa",
+    "slug": "ghisa",
+    "file": "ghisa.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Gift Space",
+    "slug": "gift-space",
+    "file": "gift-space.png",
+    "category": "other"
+  },
+  {
+    "name": "Giovane Gentile",
+    "slug": "giovane-gentile",
+    "file": "giovane-gentile.png",
+    "category": "other"
+  },
+  {
+    "name": "Gizia",
+    "slug": "gizia",
+    "file": "gizia.png",
+    "category": "other"
+  },
+  {
+    "name": "Global Anahtar",
+    "slug": "global-anahtar",
+    "file": "global-anahtar.png",
+    "category": "other"
+  },
+  {
+    "name": "Gloria Jeans Coffees",
+    "slug": "gloria-jeans-coffees",
+    "file": "gloria-jeans-coffees.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Gloria Jeans",
+    "slug": "gloria-jeans",
+    "file": "gloria-jeans.png",
+    "category": "other"
+  },
+  {
+    "name": "Go Kart",
+    "slug": "go-kart",
+    "file": "go-kart.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Godiva",
+    "slug": "godiva",
+    "file": "godiva.png",
+    "category": "other"
+  },
+  {
+    "name": "Gokmen Toy",
+    "slug": "gokmen-toy",
+    "file": "gokmen-toy.webp",
+    "category": "kids"
+  },
+  {
+    "name": "Golden Rose",
+    "slug": "golden-rose",
+    "file": "golden-rose.png",
+    "category": "other"
+  },
+  {
+    "name": "Goz Grup Optik",
+    "slug": "goz-grup-optik",
+    "file": "goz-grup-optik.webp",
+    "category": "optician"
+  },
+  {
+    "name": "Goz Grup",
+    "slug": "goz-grup",
+    "file": "goz-grup.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Granny S Waffle",
+    "slug": "granny-s-waffle",
+    "file": "granny-s-waffle.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Gratis",
+    "slug": "gratis",
+    "file": "gratis.jpg",
+    "category": "beauty"
+  },
+  {
+    "name": "Green Salad S",
+    "slug": "green-salad-s",
+    "file": "green-salad-s.png",
+    "category": "other"
+  },
+  {
+    "name": "Green Salads",
+    "slug": "green-salads",
+    "file": "green-salads.png",
+    "category": "other"
+  },
+  {
+    "name": "Greyder",
+    "slug": "greyder",
+    "file": "greyder.png",
+    "category": "other"
+  },
+  {
+    "name": "Gs Store",
+    "slug": "gs-store",
+    "file": "gs-store.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Guerro",
+    "slug": "guerro",
+    "file": "guerro.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Guess",
+    "slug": "guess",
+    "file": "guess.png",
+    "category": "other"
+  },
+  {
+    "name": "Gul Terzi",
+    "slug": "gul-terzi",
+    "file": "gul-terzi.png",
+    "category": "other"
+  },
+  {
+    "name": "Gumus Yolu",
+    "slug": "gumus-yolu",
+    "file": "gumus-yolu.png",
+    "category": "jewelry"
+  },
+  {
+    "name": "Gumusyolu",
+    "slug": "gumusyolu",
+    "file": "gumusyolu.png",
+    "category": "jewelry"
+  },
+  {
+    "name": "Gunaydin",
+    "slug": "gunaydin",
+    "file": "gunaydin.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Gurgencler Apple Premium Partner",
+    "slug": "gurgencler-apple-premium-partner",
+    "file": "gurgencler-apple-premium-partner.png",
+    "category": "electronics"
+  },
+  {
+    "name": "Gurgencler Apple Premium Reseller",
+    "slug": "gurgencler-apple-premium-reseller",
+    "file": "gurgencler-apple-premium-reseller.jpg",
+    "category": "electronics"
+  },
+  {
+    "name": "Gurgencler Apple Yetkili Servis Saglayicisi",
+    "slug": "gurgencler-apple-yetkili-servis-saglayicisi",
+    "file": "gurgencler-apple-yetkili-servis-saglayicisi.png",
+    "category": "electronics"
+  },
+  {
+    "name": "Gurgencler Apple",
+    "slug": "gurgencler-apple",
+    "file": "gurgencler-apple.jpg",
+    "category": "electronics"
+  },
+  {
+    "name": "Gurme Bahcesehir",
+    "slug": "gurme-bahcesehir",
+    "file": "gurme-bahcesehir.png",
+    "category": "other"
+  },
+  {
+    "name": "Gusto",
+    "slug": "gusto",
+    "file": "gusto.png",
+    "category": "other"
+  },
+  {
+    "name": "Guven Pideli Kofte",
+    "slug": "guven-pideli-kofte",
+    "file": "guven-pideli-kofte.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Guven Vale",
+    "slug": "guven-vale",
+    "file": "guven-vale.png",
+    "category": "other"
+  },
+  {
+    "name": "H M",
+    "slug": "h-m",
+    "file": "h-m.png",
+    "category": "other"
+  },
+  {
+    "name": "Hakke",
+    "slug": "hakke",
+    "file": "hakke.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Halkbank Atm",
+    "slug": "halkbank-atm",
+    "file": "halkbank-atm.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Halkbankasi",
+    "slug": "halkbankasi",
+    "file": "halkbankasi.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Hammer Jack",
+    "slug": "hammer-jack",
+    "file": "hammer-jack.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Hanedan I Osmanli",
+    "slug": "hanedan-i-osmanli",
+    "file": "hanedan-i-osmanli.png",
+    "category": "other"
+  },
+  {
+    "name": "Happy Family Zone",
+    "slug": "happy-family-zone",
+    "file": "happy-family-zone.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Happy Moons",
+    "slug": "happy-moons",
+    "file": "happy-moons.png",
+    "category": "other"
+  },
+  {
+    "name": "Haribo",
+    "slug": "haribo",
+    "file": "haribo.png",
+    "category": "other"
+  },
+  {
+    "name": "Hasema",
+    "slug": "hasema",
+    "file": "hasema.png",
+    "category": "other"
+  },
+  {
+    "name": "Hatemoglu Hatem Sayki",
+    "slug": "hatemoglu-hatem-sayki",
+    "file": "hatemoglu-hatem-sayki.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Hatemoglu",
+    "slug": "hatemoglu",
+    "file": "hatemoglu.png",
+    "category": "other"
+  },
+  {
+    "name": "Hays",
+    "slug": "hays",
+    "file": "hays.png",
+    "category": "other"
+  },
+  {
+    "name": "Hd Iskender",
+    "slug": "hd-iskender",
+    "file": "hd-iskender.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Hello Sweetie Haribo",
+    "slug": "hello-sweetie-haribo",
+    "file": "hello-sweetie-haribo.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Hello Sweetie",
+    "slug": "hello-sweetie",
+    "file": "hello-sweetie.png",
+    "category": "other"
+  },
+  {
+    "name": "Helvaci Ali",
+    "slug": "helvaci-ali",
+    "file": "helvaci-ali.webp",
+    "category": "other"
+  },
+  {
+    "name": "Hemington",
+    "slug": "hemington",
+    "file": "hemington.png",
+    "category": "other"
+  },
+  {
+    "name": "Hepsi Antep Ten",
+    "slug": "hepsi-antep-ten",
+    "file": "hepsi-antep-ten.png",
+    "category": "other"
+  },
+  {
+    "name": "Hiper Doviz",
+    "slug": "hiper-doviz",
+    "file": "hiper-doviz.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Hobix",
+    "slug": "hobix",
+    "file": "hobix.png",
+    "category": "other"
+  },
+  {
+    "name": "Home Sweet Home",
+    "slug": "home-sweet-home",
+    "file": "home-sweet-home.jpg",
+    "category": "home"
+  },
+  {
+    "name": "Homend",
+    "slug": "homend",
+    "file": "homend.png",
+    "category": "home"
+  },
+  {
+    "name": "Hot Durum",
+    "slug": "hot-durum",
+    "file": "hot-durum.png",
+    "category": "other"
+  },
+  {
+    "name": "Hotic",
+    "slug": "hotic",
+    "file": "hotic.png",
+    "category": "fashion"
+  },
+  {
+    "name": "House Of Superstep",
+    "slug": "house-of-superstep",
+    "file": "house-of-superstep.png",
+    "category": "other"
+  },
+  {
+    "name": "Https Www Popeyes Com Tr",
+    "slug": "https-www-popeyes-com-tr",
+    "file": "https-www-popeyes-com-tr.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Hummel",
+    "slug": "hummel",
+    "file": "hummel.png",
+    "category": "other"
+  },
+  {
+    "name": "Hunkar Ev Yemekleri",
+    "slug": "hunkar-ev-yemekleri",
+    "file": "hunkar-ev-yemekleri.jpg",
+    "category": "food-drink"
+  },
+  {
+    "name": "Huqqabaz",
+    "slug": "huqqabaz",
+    "file": "huqqabaz.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Ice Bear Dondurma",
+    "slug": "ice-bear-dondurma",
+    "file": "ice-bear-dondurma.jpg",
+    "category": "food-drink"
+  },
+  {
+    "name": "Idas",
+    "slug": "idas",
+    "file": "idas.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Idilbaby Mamino",
+    "slug": "idilbaby-mamino",
+    "file": "idilbaby-mamino.jpg",
+    "category": "kids"
+  },
+  {
+    "name": "Ikiler",
+    "slug": "ikiler",
+    "file": "ikiler.png",
+    "category": "supermarket"
+  },
+  {
+    "name": "Iktisat Lostra",
+    "slug": "iktisat-lostra",
+    "file": "iktisat-lostra.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Ilmio",
+    "slug": "ilmio",
+    "file": "ilmio.png",
+    "category": "other"
+  },
+  {
+    "name": "Ilvi",
+    "slug": "ilvi",
+    "file": "ilvi.png",
+    "category": "other"
+  },
+  {
+    "name": "In Street",
+    "slug": "in-street",
+    "file": "in-street.png",
+    "category": "other"
+  },
+  {
+    "name": "Incity",
+    "slug": "incity",
+    "file": "incity.png",
+    "category": "other"
+  },
+  {
+    "name": "Indigo Blue",
+    "slug": "indigo-blue",
+    "file": "indigo-blue.webp",
+    "category": "other"
+  },
+  {
+    "name": "Instreet",
+    "slug": "instreet",
+    "file": "instreet.webp",
+    "category": "other"
+  },
+  {
+    "name": "Intersport",
+    "slug": "intersport",
+    "file": "intersport.jpg",
+    "category": "sports"
+  },
+  {
+    "name": "Intimissimi",
+    "slug": "intimissimi",
+    "file": "intimissimi.png",
+    "category": "other"
+  },
+  {
+    "name": "Ipekyol",
+    "slug": "ipekyol",
+    "file": "ipekyol.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Is Bankasi Atm",
+    "slug": "is-bankasi-atm",
+    "file": "is-bankasi-atm.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Is Bankasi",
+    "slug": "is-bankasi",
+    "file": "is-bankasi.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Iskender Ekspres",
+    "slug": "iskender-ekspres",
+    "file": "iskender-ekspres.png",
+    "category": "other"
+  },
+  {
+    "name": "Iskender",
+    "slug": "iskender",
+    "file": "iskender.png",
+    "category": "other"
+  },
+  {
+    "name": "Istanbul Gastronomi Merkezi",
+    "slug": "istanbul-gastronomi-merkezi",
+    "file": "istanbul-gastronomi-merkezi.png",
+    "category": "other"
+  },
+  {
+    "name": "Istinye Tavukcusu",
+    "slug": "istinye-tavukcusu",
+    "file": "istinye-tavukcusu.png",
+    "category": "other"
+  },
+  {
+    "name": "Italian",
+    "slug": "italian",
+    "file": "italian.png",
+    "category": "other"
+  },
+  {
+    "name": "Jack Jones",
+    "slug": "jack-jones",
+    "file": "jack-jones.png",
+    "category": "other"
+  },
+  {
+    "name": "Jakamen",
+    "slug": "jakamen",
+    "file": "jakamen.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Jbl",
+    "slug": "jbl",
+    "file": "jbl.png",
+    "category": "other"
+  },
+  {
+    "name": "Jeans Lab",
+    "slug": "jeans-lab",
+    "file": "jeans-lab.png",
+    "category": "other"
+  },
+  {
+    "name": "Jeanslab",
+    "slug": "jeanslab",
+    "file": "jeanslab.png",
+    "category": "other"
+  },
+  {
+    "name": "Jimmy Key",
+    "slug": "jimmy-key",
+    "file": "jimmy-key.png",
+    "category": "other"
+  },
+  {
+    "name": "Joia",
+    "slug": "joia",
+    "file": "joia.png",
+    "category": "other"
+  },
+  {
+    "name": "Jolly",
+    "slug": "jolly",
+    "file": "jolly.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Journey",
+    "slug": "journey",
+    "file": "journey.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Jumbo",
+    "slug": "jumbo",
+    "file": "jumbo.png",
+    "category": "other"
+  },
+  {
+    "name": "Jysk",
+    "slug": "jysk",
+    "file": "jysk.png",
+    "category": "other"
+  },
+  {
+    "name": "Kadayifzade",
+    "slug": "kadayifzade",
+    "file": "kadayifzade.png",
+    "category": "other"
+  },
+  {
+    "name": "Kadirgali Osmanli Yemekleri",
+    "slug": "kadirgali-osmanli-yemekleri",
+    "file": "kadirgali-osmanli-yemekleri.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Kafkas",
+    "slug": "kafkas",
+    "file": "kafkas.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Kagan Parfumeri",
+    "slug": "kagan-parfumeri",
+    "file": "kagan-parfumeri.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Kahve Dukkani",
+    "slug": "kahve-dukkani",
+    "file": "kahve-dukkani.webp",
+    "category": "other"
+  },
+  {
+    "name": "Kahve Dunyasi",
+    "slug": "kahve-dunyasi",
+    "file": "kahve-dunyasi.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Kallavi Kahve",
+    "slug": "kallavi-kahve",
+    "file": "kallavi-kahve.png",
+    "category": "other"
+  },
+  {
+    "name": "Kamalion",
+    "slug": "kamalion",
+    "file": "kamalion.png",
+    "category": "other"
+  },
+  {
+    "name": "Karaca Container",
+    "slug": "karaca-container",
+    "file": "karaca-container.png",
+    "category": "other"
+  },
+  {
+    "name": "Karaca Home",
+    "slug": "karaca-home",
+    "file": "karaca-home.jpg",
+    "category": "home"
+  },
+  {
+    "name": "Karaca Zuccaciye",
+    "slug": "karaca-zuccaciye",
+    "file": "karaca-zuccaciye.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Karaca",
+    "slug": "karaca",
+    "file": "karaca.png",
+    "category": "other"
+  },
+  {
+    "name": "Kare Doviz",
+    "slug": "kare-doviz",
+    "file": "kare-doviz.png",
+    "category": "other"
+  },
+  {
+    "name": "Karevi",
+    "slug": "karevi",
+    "file": "karevi.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Kasap Doner",
+    "slug": "kasap-doner",
+    "file": "kasap-doner.jpg",
+    "category": "food-drink"
+  },
+  {
+    "name": "Kayra",
+    "slug": "kayra",
+    "file": "kayra.png",
+    "category": "other"
+  },
+  {
+    "name": "Kayseri Mutfagi",
+    "slug": "kayseri-mutfagi",
+    "file": "kayseri-mutfagi.png",
+    "category": "other"
+  },
+  {
+    "name": "Kelebek",
+    "slug": "kelebek",
+    "file": "kelebek.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Kemal Tanca",
+    "slug": "kemal-tanca",
+    "file": "kemal-tanca.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Kfc",
+    "slug": "kfc",
+    "file": "kfc.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Kids Go",
+    "slug": "kids-go",
+    "file": "kids-go.png",
+    "category": "kids"
+  },
+  {
+    "name": "Kids Home",
+    "slug": "kids-home",
+    "file": "kids-home.png",
+    "category": "kids"
+  },
+  {
+    "name": "Kigili",
+    "slug": "kigili",
+    "file": "kigili.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Kiit Gamer",
+    "slug": "kiit-gamer",
+    "file": "kiit-gamer.png",
+    "category": "other"
+  },
+  {
+    "name": "Kiko Milano",
+    "slug": "kiko-milano",
+    "file": "kiko-milano.png",
+    "category": "other"
+  },
+  {
+    "name": "Kiko",
+    "slug": "kiko",
+    "file": "kiko.png",
+    "category": "other"
+  },
+  {
+    "name": "Kilikya Eczanesi",
+    "slug": "kilikya-eczanesi",
+    "file": "kilikya-eczanesi.png",
+    "category": "other"
+  },
+  {
+    "name": "Kip",
+    "slug": "kip",
+    "file": "kip.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Kiswah",
+    "slug": "kiswah",
+    "file": "kiswah.png",
+    "category": "other"
+  },
+  {
+    "name": "Kitikate",
+    "slug": "kitikate",
+    "file": "kitikate.png",
+    "category": "other"
+  },
+  {
+    "name": "Kizilay",
+    "slug": "kizilay",
+    "file": "kizilay.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Knitss",
+    "slug": "knitss",
+    "file": "knitss.png",
+    "category": "other"
+  },
+  {
+    "name": "Kocak Gold",
+    "slug": "kocak-gold",
+    "file": "kocak-gold.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Kochler",
+    "slug": "kochler",
+    "file": "kochler.png",
+    "category": "other"
+  },
+  {
+    "name": "Koctas Fix",
+    "slug": "koctas-fix",
+    "file": "koctas-fix.png",
+    "category": "home"
+  },
+  {
+    "name": "Koctas",
+    "slug": "koctas",
+    "file": "koctas.jpg",
+    "category": "home"
+  },
+  {
+    "name": "Kofteci Ramiz",
+    "slug": "kofteci-ramiz",
+    "file": "kofteci-ramiz.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Kom",
+    "slug": "kom",
+    "file": "kom.png",
+    "category": "other"
+  },
+  {
+    "name": "Konya Sofrasi",
+    "slug": "konya-sofrasi",
+    "file": "konya-sofrasi.png",
+    "category": "other"
+  },
+  {
+    "name": "Konyali Haci Usta",
+    "slug": "konyali-haci-usta",
+    "file": "konyali-haci-usta.png",
+    "category": "other"
+  },
+  {
+    "name": "Konyali Saat",
+    "slug": "konyali-saat",
+    "file": "konyali-saat.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Koray Spor",
+    "slug": "koray-spor",
+    "file": "koray-spor.webp",
+    "category": "sports"
+  },
+  {
+    "name": "Korkmaz",
+    "slug": "korkmaz",
+    "file": "korkmaz.png",
+    "category": "other"
+  },
+  {
+    "name": "Korupark Bowling",
+    "slug": "korupark-bowling",
+    "file": "korupark-bowling.png",
+    "category": "other"
+  },
+  {
+    "name": "Korupark Eczane",
+    "slug": "korupark-eczane",
+    "file": "korupark-eczane.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Korupark Iletisim",
+    "slug": "korupark-iletisim",
+    "file": "korupark-iletisim.png",
+    "category": "other"
+  },
+  {
+    "name": "Korupark Lostra",
+    "slug": "korupark-lostra",
+    "file": "korupark-lostra.png",
+    "category": "other"
+  },
+  {
+    "name": "Korupark Oto Yikama",
+    "slug": "korupark-oto-yikama",
+    "file": "korupark-oto-yikama.png",
+    "category": "other"
+  },
+  {
+    "name": "Korupark Taksi",
+    "slug": "korupark-taksi",
+    "file": "korupark-taksi.png",
+    "category": "other"
+  },
+  {
+    "name": "Koton B",
+    "slug": "koton-b",
+    "file": "koton-b.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Koton",
+    "slug": "koton",
+    "file": "koton.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Koza Art Galeri",
+    "slug": "koza-art-galeri",
+    "file": "koza-art-galeri.png",
+    "category": "other"
+  },
+  {
+    "name": "Kral Sakir Tema Park",
+    "slug": "kral-sakir-tema-park",
+    "file": "kral-sakir-tema-park.png",
+    "category": "other"
+  },
+  {
+    "name": "Kudo Kudo",
+    "slug": "kudo-kudo",
+    "file": "kudo-kudo.png",
+    "category": "other"
+  },
+  {
+    "name": "Kumpir Box",
+    "slug": "kumpir-box",
+    "file": "kumpir-box.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Kumpir Chick",
+    "slug": "kumpir-chick",
+    "file": "kumpir-chick.png",
+    "category": "other"
+  },
+  {
+    "name": "Kumsal Park",
+    "slug": "kumsal-park",
+    "file": "kumsal-park.png",
+    "category": "other"
+  },
+  {
+    "name": "Kuppeli Accesories",
+    "slug": "kuppeli-accesories",
+    "file": "kuppeli-accesories.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Kuppeli Accessories",
+    "slug": "kuppeli-accessories",
+    "file": "kuppeli-accessories.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Kuppeli",
+    "slug": "kuppeli",
+    "file": "kuppeli.png",
+    "category": "other"
+  },
+  {
+    "name": "Kuveyt Turk",
+    "slug": "kuveyt-turk",
+    "file": "kuveyt-turk.png",
+    "category": "other"
+  },
+  {
+    "name": "L Occitane",
+    "slug": "l-occitane",
+    "file": "l-occitane.png",
+    "category": "other"
+  },
+  {
+    "name": "La Luce",
+    "slug": "la-luce",
+    "file": "la-luce.png",
+    "category": "other"
+  },
+  {
+    "name": "Lacoste",
+    "slug": "lacoste",
+    "file": "lacoste.png",
+    "category": "other"
+  },
+  {
+    "name": "Laura Bella",
+    "slug": "laura-bella",
+    "file": "laura-bella.png",
+    "category": "other"
+  },
+  {
+    "name": "Lc Waikiki Baby",
+    "slug": "lc-waikiki-baby",
+    "file": "lc-waikiki-baby.jpg",
+    "category": "kids"
+  },
+  {
+    "name": "Lc Waikiki Kids",
+    "slug": "lc-waikiki-kids",
+    "file": "lc-waikiki-kids.png",
+    "category": "kids"
+  },
+  {
+    "name": "Lc Waikiki",
+    "slug": "lc-waikiki",
+    "file": "lc-waikiki.png",
+    "category": "other"
+  },
+  {
+    "name": "Lcw Dream",
+    "slug": "lcw-dream",
+    "file": "lcw-dream.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Lcw Home",
+    "slug": "lcw-home",
+    "file": "lcw-home.webp",
+    "category": "fashion"
+  },
+  {
+    "name": "Lcw Kids Home",
+    "slug": "lcw-kids-home",
+    "file": "lcw-kids-home.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Lcw Modest",
+    "slug": "lcw-modest",
+    "file": "lcw-modest.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Lcw Xside",
+    "slug": "lcw-xside",
+    "file": "lcw-xside.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Lcw",
+    "slug": "lcw",
+    "file": "lcw.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Lcwaikiki",
+    "slug": "lcwaikiki",
+    "file": "lcwaikiki.webp",
+    "category": "fashion"
+  },
+  {
+    "name": "Le Demon",
+    "slug": "le-demon",
+    "file": "le-demon.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Le Pain Quotidien",
+    "slug": "le-pain-quotidien",
+    "file": "le-pain-quotidien.png",
+    "category": "other"
+  },
+  {
+    "name": "Lee Wrangler",
+    "slug": "lee-wrangler",
+    "file": "lee-wrangler.png",
+    "category": "other"
+  },
+  {
+    "name": "Lelas Parfum",
+    "slug": "lelas-parfum",
+    "file": "lelas-parfum.jpg",
+    "category": "beauty"
+  },
+  {
+    "name": "Lelas",
+    "slug": "lelas",
+    "file": "lelas.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Lescon",
+    "slug": "lescon",
+    "file": "lescon.png",
+    "category": "other"
+  },
+  {
+    "name": "Levi S",
+    "slug": "levi-s",
+    "file": "levi-s.png",
+    "category": "other"
+  },
+  {
+    "name": "Lg",
+    "slug": "lg",
+    "file": "lg.jpg",
+    "category": "electronics"
+  },
+  {
+    "name": "Linens",
+    "slug": "linens",
+    "file": "linens.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Little Big",
+    "slug": "little-big",
+    "file": "little-big.png",
+    "category": "other"
+  },
+  {
+    "name": "Lizay Pirlanta",
+    "slug": "lizay-pirlanta",
+    "file": "lizay-pirlanta.jpg",
+    "category": "jewelry"
+  },
+  {
+    "name": "Lizay",
+    "slug": "lizay",
+    "file": "lizay.png",
+    "category": "other"
+  },
+  {
+    "name": "Loft",
+    "slug": "loft",
+    "file": "loft.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Loris Parfum",
+    "slug": "loris-parfum",
+    "file": "loris-parfum.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Lostra Saloon",
+    "slug": "lostra-saloon",
+    "file": "lostra-saloon.png",
+    "category": "other"
+  },
+  {
+    "name": "Lova Yatak",
+    "slug": "lova-yatak",
+    "file": "lova-yatak.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Love My Body",
+    "slug": "love-my-body",
+    "file": "love-my-body.png",
+    "category": "other"
+  },
+  {
+    "name": "Loya",
+    "slug": "loya",
+    "file": "loya.png",
+    "category": "other"
+  },
+  {
+    "name": "Ltb Jeans",
+    "slug": "ltb-jeans",
+    "file": "ltb-jeans.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Ltb",
+    "slug": "ltb",
+    "file": "ltb.png",
+    "category": "other"
+  },
+  {
+    "name": "Lufian",
+    "slug": "lufian",
+    "file": "lufian.png",
+    "category": "other"
+  },
+  {
+    "name": "Lui Jo Milano",
+    "slug": "lui-jo-milano",
+    "file": "lui-jo-milano.png",
+    "category": "other"
+  },
+  {
+    "name": "Lumberjack",
+    "slug": "lumberjack",
+    "file": "lumberjack.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Luzzo Jewellery",
+    "slug": "luzzo-jewellery",
+    "file": "luzzo-jewellery.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Luzzo",
+    "slug": "luzzo",
+    "file": "luzzo.webp",
+    "category": "other"
+  },
+  {
+    "name": "Maa Althahab",
+    "slug": "maa-althahab",
+    "file": "maa-althahab.png",
+    "category": "other"
+  },
+  {
+    "name": "Mac Fit",
+    "slug": "mac-fit",
+    "file": "mac-fit.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Mac",
+    "slug": "mac",
+    "file": "mac.png",
+    "category": "other"
+  },
+  {
+    "name": "Macfit",
+    "slug": "macfit",
+    "file": "macfit.png",
+    "category": "other"
+  },
+  {
+    "name": "Mad Parfum",
+    "slug": "mad-parfum",
+    "file": "mad-parfum.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Mad Parfume",
+    "slug": "mad-parfume",
+    "file": "mad-parfume.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Mad Parfumeur",
+    "slug": "mad-parfumeur",
+    "file": "mad-parfumeur.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Madame Coco",
+    "slug": "madame-coco",
+    "file": "madame-coco.png",
+    "category": "other"
+  },
+  {
+    "name": "Mado Dondurma",
+    "slug": "mado-dondurma",
+    "file": "mado-dondurma.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Mado",
+    "slug": "mado",
+    "file": "mado.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Magnolia Bakery",
+    "slug": "magnolia-bakery",
+    "file": "magnolia-bakery.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Magnolia Shop",
+    "slug": "magnolia-shop",
+    "file": "magnolia-shop.png",
+    "category": "other"
+  },
+  {
+    "name": "Makarnam",
+    "slug": "makarnam",
+    "file": "makarnam.png",
+    "category": "other"
+  },
+  {
+    "name": "Malatya Pazari",
+    "slug": "malatya-pazari",
+    "file": "malatya-pazari.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Mall Of Antalya Sahne",
+    "slug": "mall-of-antalya-sahne",
+    "file": "mall-of-antalya-sahne.png",
+    "category": "other"
+  },
+  {
+    "name": "Mamino",
+    "slug": "mamino",
+    "file": "mamino.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Manche",
+    "slug": "manche",
+    "file": "manche.png",
+    "category": "other"
+  },
+  {
+    "name": "Mango Man",
+    "slug": "mango-man",
+    "file": "mango-man.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Mango",
+    "slug": "mango",
+    "file": "mango.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Marka Park",
+    "slug": "marka-park",
+    "file": "marka-park.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Marks Spencer",
+    "slug": "marks-spencer",
+    "file": "marks-spencer.png",
+    "category": "other"
+  },
+  {
+    "name": "Massimo Dutti",
+    "slug": "massimo-dutti",
+    "file": "massimo-dutti.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Matrix Spor Salonu",
+    "slug": "matrix-spor-salonu",
+    "file": "matrix-spor-salonu.png",
+    "category": "sports"
+  },
+  {
+    "name": "Mavi Jeans",
+    "slug": "mavi-jeans",
+    "file": "mavi-jeans.png",
+    "category": "other"
+  },
+  {
+    "name": "Mcdonald S",
+    "slug": "mcdonald-s",
+    "file": "mcdonald-s.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Mcdonalds",
+    "slug": "mcdonalds",
+    "file": "mcdonalds.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Media Markt",
+    "slug": "media-markt",
+    "file": "media-markt.png",
+    "category": "other"
+  },
+  {
+    "name": "Mediamarkt",
+    "slug": "mediamarkt",
+    "file": "mediamarkt.png",
+    "category": "electronics"
+  },
+  {
+    "name": "Mellon Kuru Temizleme",
+    "slug": "mellon-kuru-temizleme",
+    "file": "mellon-kuru-temizleme.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Merrs Optik",
+    "slug": "merrs-optik",
+    "file": "merrs-optik.png",
+    "category": "optician"
+  },
+  {
+    "name": "Merumy",
+    "slug": "merumy",
+    "file": "merumy.png",
+    "category": "other"
+  },
+  {
+    "name": "Mi Store",
+    "slug": "mi-store",
+    "file": "mi-store.png",
+    "category": "other"
+  },
+  {
+    "name": "Midpoint",
+    "slug": "midpoint",
+    "file": "midpoint.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Migros",
+    "slug": "migros",
+    "file": "migros.png",
+    "category": "supermarket"
+  },
+  {
+    "name": "Miin",
+    "slug": "miin",
+    "file": "miin.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Mikel Coffee",
+    "slug": "mikel-coffee",
+    "file": "mikel-coffee.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Mini Jokey Standi",
+    "slug": "mini-jokey-standi",
+    "file": "mini-jokey-standi.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Minikido",
+    "slug": "minikido",
+    "file": "minikido.png",
+    "category": "other"
+  },
+  {
+    "name": "Miniso",
+    "slug": "miniso",
+    "file": "miniso.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Mint Bar",
+    "slug": "mint-bar",
+    "file": "mint-bar.png",
+    "category": "other"
+  },
+  {
+    "name": "Minycenter",
+    "slug": "minycenter",
+    "file": "minycenter.png",
+    "category": "other"
+  },
+  {
+    "name": "Mizalle",
+    "slug": "mizalle",
+    "file": "mizalle.png",
+    "category": "other"
+  },
+  {
+    "name": "Morven",
+    "slug": "morven",
+    "file": "morven.png",
+    "category": "other"
+  },
+  {
+    "name": "Moto Space",
+    "slug": "moto-space",
+    "file": "moto-space.png",
+    "category": "other"
+  },
+  {
+    "name": "Mr D I Y",
+    "slug": "mr-d-i-y",
+    "file": "mr-d-i-y.png",
+    "category": "other"
+  },
+  {
+    "name": "Mr Zago",
+    "slug": "mr-zago",
+    "file": "mr-zago.png",
+    "category": "other"
+  },
+  {
+    "name": "Mrdiy",
+    "slug": "mrdiy",
+    "file": "mrdiy.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Mucevher Exclusive",
+    "slug": "mucevher-exclusive",
+    "file": "mucevher-exclusive.jpg",
+    "category": "jewelry"
+  },
+  {
+    "name": "Mudo Collection",
+    "slug": "mudo-collection",
+    "file": "mudo-collection.png",
+    "category": "other"
+  },
+  {
+    "name": "Mudo Concept",
+    "slug": "mudo-concept",
+    "file": "mudo-concept.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Mudo Mudo Home",
+    "slug": "mudo-mudo-home",
+    "file": "mudo-mudo-home.jpg",
+    "category": "home"
+  },
+  {
+    "name": "Mudo",
+    "slug": "mudo",
+    "file": "mudo.png",
+    "category": "other"
+  },
+  {
+    "name": "Muscent Parfum",
+    "slug": "muscent-parfum",
+    "file": "muscent-parfum.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Muscent",
+    "slug": "muscent",
+    "file": "muscent.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Mutlu Optik",
+    "slug": "mutlu-optik",
+    "file": "mutlu-optik.jpg",
+    "category": "optician"
+  },
+  {
+    "name": "Muzip Toys",
+    "slug": "muzip-toys",
+    "file": "muzip-toys.png",
+    "category": "kids"
+  },
+  {
+    "name": "Naramaxx",
+    "slug": "naramaxx",
+    "file": "naramaxx.png",
+    "category": "other"
+  },
+  {
+    "name": "Natolia",
+    "slug": "natolia",
+    "file": "natolia.png",
+    "category": "other"
+  },
+  {
+    "name": "Nautica",
+    "slug": "nautica",
+    "file": "nautica.png",
+    "category": "other"
+  },
+  {
+    "name": "Neslihan Canpolat",
+    "slug": "neslihan-canpolat",
+    "file": "neslihan-canpolat.png",
+    "category": "other"
+  },
+  {
+    "name": "Nespresso",
+    "slug": "nespresso",
+    "file": "nespresso.png",
+    "category": "other"
+  },
+  {
+    "name": "Nettech",
+    "slug": "nettech",
+    "file": "nettech.webp",
+    "category": "electronics"
+  },
+  {
+    "name": "Network",
+    "slug": "network",
+    "file": "network.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Nevale",
+    "slug": "nevale",
+    "file": "nevale.png",
+    "category": "other"
+  },
+  {
+    "name": "Newvale",
+    "slug": "newvale",
+    "file": "newvale.png",
+    "category": "other"
+  },
+  {
+    "name": "Nike",
+    "slug": "nike",
+    "file": "nike.jpg",
+    "category": "sports"
+  },
+  {
+    "name": "Nine West",
+    "slug": "nine-west",
+    "file": "nine-west.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Nocturne",
+    "slug": "nocturne",
+    "file": "nocturne.png",
+    "category": "other"
+  },
+  {
+    "name": "Noi",
+    "slug": "noi",
+    "file": "noi.png",
+    "category": "other"
+  },
+  {
+    "name": "Nomination Italy",
+    "slug": "nomination-italy",
+    "file": "nomination-italy.png",
+    "category": "other"
+  },
+  {
+    "name": "Nomination",
+    "slug": "nomination",
+    "file": "nomination.png",
+    "category": "other"
+  },
+  {
+    "name": "Notebook",
+    "slug": "notebook",
+    "file": "notebook.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Nuans Terzi",
+    "slug": "nuans-terzi",
+    "file": "nuans-terzi.png",
+    "category": "other"
+  },
+  {
+    "name": "Nur Abla Karadeniz Sofrasi",
+    "slug": "nur-abla-karadeniz-sofrasi",
+    "file": "nur-abla-karadeniz-sofrasi.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Nur S",
+    "slug": "nur-s",
+    "file": "nur-s.png",
+    "category": "other"
+  },
+  {
+    "name": "Occasion",
+    "slug": "occasion",
+    "file": "occasion.png",
+    "category": "other"
+  },
+  {
+    "name": "Oil Park",
+    "slug": "oil-park",
+    "file": "oil-park.png",
+    "category": "other"
+  },
+  {
+    "name": "Olcartur",
+    "slug": "olcartur",
+    "file": "olcartur.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Olex Moi Garage",
+    "slug": "olex-moi-garage",
+    "file": "olex-moi-garage.png",
+    "category": "other"
+  },
+  {
+    "name": "Opmar Optik",
+    "slug": "opmar-optik",
+    "file": "opmar-optik.jpg",
+    "category": "optician"
+  },
+  {
+    "name": "Ops Play Kids",
+    "slug": "ops-play-kids",
+    "file": "ops-play-kids.png",
+    "category": "kids"
+  },
+  {
+    "name": "Opticity",
+    "slug": "opticity",
+    "file": "opticity.png",
+    "category": "optician"
+  },
+  {
+    "name": "Orient Bazaar",
+    "slug": "orient-bazaar",
+    "file": "orient-bazaar.png",
+    "category": "other"
+  },
+  {
+    "name": "Orient S Silver",
+    "slug": "orient-s-silver",
+    "file": "orient-s-silver.png",
+    "category": "other"
+  },
+  {
+    "name": "Orjinal Terzi",
+    "slug": "orjinal-terzi",
+    "file": "orjinal-terzi.png",
+    "category": "other"
+  },
+  {
+    "name": "Ortakoy Kumpircisi",
+    "slug": "ortakoy-kumpircisi",
+    "file": "ortakoy-kumpircisi.webp",
+    "category": "other"
+  },
+  {
+    "name": "Ortopedia",
+    "slug": "ortopedia",
+    "file": "ortopedia.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Oses Cigkofte",
+    "slug": "oses-cigkofte",
+    "file": "oses-cigkofte.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Osmanli Oud",
+    "slug": "osmanli-oud",
+    "file": "osmanli-oud.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Osmanli Turk Mutfagi",
+    "slug": "osmanli-turk-mutfagi",
+    "file": "osmanli-turk-mutfagi.png",
+    "category": "other"
+  },
+  {
+    "name": "Otantik Kumpir",
+    "slug": "otantik-kumpir",
+    "file": "otantik-kumpir.png",
+    "category": "other"
+  },
+  {
+    "name": "Otto Bite",
+    "slug": "otto-bite",
+    "file": "otto-bite.png",
+    "category": "other"
+  },
+  {
+    "name": "Oxxo",
+    "slug": "oxxo",
+    "file": "oxxo.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Oyku Saat Tamir Servisi",
+    "slug": "oyku-saat-tamir-servisi",
+    "file": "oyku-saat-tamir-servisi.png",
+    "category": "other"
+  },
+  {
+    "name": "Oysho",
+    "slug": "oysho",
+    "file": "oysho.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Ozdilek",
+    "slug": "ozdilek",
+    "file": "ozdilek.png",
+    "category": "supermarket"
+  },
+  {
+    "name": "Ozen Optik",
+    "slug": "ozen-optik",
+    "file": "ozen-optik.jpg",
+    "category": "optician"
+  },
+  {
+    "name": "Ozgen Ekspres",
+    "slug": "ozgen-ekspres",
+    "file": "ozgen-ekspres.png",
+    "category": "other"
+  },
+  {
+    "name": "Ozsut",
+    "slug": "ozsut",
+    "file": "ozsut.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Panco",
+    "slug": "panco",
+    "file": "panco.png",
+    "category": "other"
+  },
+  {
+    "name": "Pandora",
+    "slug": "pandora",
+    "file": "pandora.png",
+    "category": "other"
+  },
+  {
+    "name": "Parfois",
+    "slug": "parfois",
+    "file": "parfois.png",
+    "category": "other"
+  },
+  {
+    "name": "Parfum Lab",
+    "slug": "parfum-lab",
+    "file": "parfum-lab.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Parfumane",
+    "slug": "parfumane",
+    "file": "parfumane.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Paribu Cineverse",
+    "slug": "paribu-cineverse",
+    "file": "paribu-cineverse.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Paribucineverse",
+    "slug": "paribucineverse",
+    "file": "paribucineverse.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Pasabahce Magazalari",
+    "slug": "pasabahce-magazalari",
+    "file": "pasabahce-magazalari.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Pasabahce",
+    "slug": "pasabahce",
+    "file": "pasabahce.png",
+    "category": "other"
+  },
+  {
+    "name": "Pasta Picasso",
+    "slug": "pasta-picasso",
+    "file": "pasta-picasso.png",
+    "category": "other"
+  },
+  {
+    "name": "Paul Mark",
+    "slug": "paul-mark",
+    "file": "paul-mark.png",
+    "category": "other"
+  },
+  {
+    "name": "Paul Shark",
+    "slug": "paul-shark",
+    "file": "paul-shark.png",
+    "category": "other"
+  },
+  {
+    "name": "Pelo Kuafor",
+    "slug": "pelo-kuafor",
+    "file": "pelo-kuafor.png",
+    "category": "other"
+  },
+  {
+    "name": "Pemvia",
+    "slug": "pemvia",
+    "file": "pemvia.png",
+    "category": "other"
+  },
+  {
+    "name": "Penelope",
+    "slug": "penelope",
+    "file": "penelope.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Penti",
+    "slug": "penti",
+    "file": "penti.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Pera Dis Klinik",
+    "slug": "pera-dis-klinik",
+    "file": "pera-dis-klinik.png",
+    "category": "other"
+  },
+  {
+    "name": "Perge Kuyumculuk",
+    "slug": "perge-kuyumculuk",
+    "file": "perge-kuyumculuk.png",
+    "category": "jewelry"
+  },
+  {
+    "name": "Permun",
+    "slug": "permun",
+    "file": "permun.png",
+    "category": "other"
+  },
+  {
+    "name": "Perotti",
+    "slug": "perotti",
+    "file": "perotti.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Perspective",
+    "slug": "perspective",
+    "file": "perspective.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Peshtemall",
+    "slug": "peshtemall",
+    "file": "peshtemall.png",
+    "category": "other"
+  },
+  {
+    "name": "Phablet Shield",
+    "slug": "phablet-shield",
+    "file": "phablet-shield.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Phone Hospital",
+    "slug": "phone-hospital",
+    "file": "phone-hospital.png",
+    "category": "electronics"
+  },
+  {
+    "name": "Pide By Pide",
+    "slug": "pide-by-pide",
+    "file": "pide-by-pide.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Pidem",
+    "slug": "pidem",
+    "file": "pidem.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Pierre Cardin",
+    "slug": "pierre-cardin",
+    "file": "pierre-cardin.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Pinkberry",
+    "slug": "pinkberry",
+    "file": "pinkberry.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Pirlant",
+    "slug": "pirlant",
+    "file": "pirlant.png",
+    "category": "other"
+  },
+  {
+    "name": "Piserro",
+    "slug": "piserro",
+    "file": "piserro.png",
+    "category": "other"
+  },
+  {
+    "name": "Playbowling",
+    "slug": "playbowling",
+    "file": "playbowling.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Playland",
+    "slug": "playland",
+    "file": "playland.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Plaza Petshop",
+    "slug": "plaza-petshop",
+    "file": "plaza-petshop.webp",
+    "category": "other"
+  },
+  {
+    "name": "Polo Garage Men",
+    "slug": "polo-garage-men",
+    "file": "polo-garage-men.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Polo Garage Women",
+    "slug": "polo-garage-women",
+    "file": "polo-garage-women.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Polo Garage",
+    "slug": "polo-garage",
+    "file": "polo-garage.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Popeyes",
+    "slug": "popeyes",
+    "file": "popeyes.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Porland",
+    "slug": "porland",
+    "file": "porland.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Prenses Bijuteri",
+    "slug": "prenses-bijuteri",
+    "file": "prenses-bijuteri.webp",
+    "category": "other"
+  },
+  {
+    "name": "Pull Bear",
+    "slug": "pull-bear",
+    "file": "pull-bear.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Puma",
+    "slug": "puma",
+    "file": "puma.png",
+    "category": "sports"
+  },
+  {
+    "name": "Purpur Accessories",
+    "slug": "purpur-accessories",
+    "file": "purpur-accessories.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Qcharge Sarj Istasyonu",
+    "slug": "qcharge-sarj-istasyonu",
+    "file": "qcharge-sarj-istasyonu.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Qnb Finansbank Atm",
+    "slug": "qnb-finansbank-atm",
+    "file": "qnb-finansbank-atm.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Qnb Finansbank",
+    "slug": "qnb-finansbank",
+    "file": "qnb-finansbank.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Rain Water",
+    "slug": "rain-water",
+    "file": "rain-water.png",
+    "category": "other"
+  },
+  {
+    "name": "Ramsey",
+    "slug": "ramsey",
+    "file": "ramsey.png",
+    "category": "other"
+  },
+  {
+    "name": "Reebok",
+    "slug": "reebok",
+    "file": "reebok.png",
+    "category": "sports"
+  },
+  {
+    "name": "Reeder",
+    "slug": "reeder",
+    "file": "reeder.png",
+    "category": "other"
+  },
+  {
+    "name": "Reef Parfum",
+    "slug": "reef-parfum",
+    "file": "reef-parfum.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Reis",
+    "slug": "reis",
+    "file": "reis.png",
+    "category": "other"
+  },
+  {
+    "name": "Rent Go",
+    "slug": "rent-go",
+    "file": "rent-go.png",
+    "category": "other"
+  },
+  {
+    "name": "Rentgo",
+    "slug": "rentgo",
+    "file": "rentgo.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Reyhan Coskun Aksesuar",
+    "slug": "reyhan-coskun-aksesuar",
+    "file": "reyhan-coskun-aksesuar.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Riga Moda Evi",
+    "slug": "riga-moda-evi",
+    "file": "riga-moda-evi.png",
+    "category": "other"
+  },
+  {
+    "name": "Roberto Bravo",
+    "slug": "roberto-bravo",
+    "file": "roberto-bravo.png",
+    "category": "other"
+  },
+  {
+    "name": "Roman",
+    "slug": "roman",
+    "file": "roman.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Rose Mary Paris",
+    "slug": "rose-mary-paris",
+    "file": "rose-mary-paris.png",
+    "category": "jewelry"
+  },
+  {
+    "name": "Rossmann",
+    "slug": "rossmann",
+    "file": "rossmann.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Royal Platinum Parfum",
+    "slug": "royal-platinum-parfum",
+    "file": "royal-platinum-parfum.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Ruba",
+    "slug": "ruba",
+    "file": "ruba.png",
+    "category": "other"
+  },
+  {
+    "name": "Rue",
+    "slug": "rue",
+    "file": "rue.png",
+    "category": "other"
+  },
+  {
+    "name": "Ruz Ka Aksesuar",
+    "slug": "ruz-ka-aksesuar",
+    "file": "ruz-ka-aksesuar.png",
+    "category": "other"
+  },
+  {
+    "name": "Saat Deposu",
+    "slug": "saat-deposu",
+    "file": "saat-deposu.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Saat Saat Exclusive",
+    "slug": "saat-saat-exclusive",
+    "file": "saat-saat-exclusive.png",
+    "category": "other"
+  },
+  {
+    "name": "Saat Saat",
+    "slug": "saat-saat",
+    "file": "saat-saat.png",
+    "category": "other"
+  },
+  {
+    "name": "Saatleri Ayarlama Enstitusu",
+    "slug": "saatleri-ayarlama-enstitusu",
+    "file": "saatleri-ayarlama-enstitusu.png",
+    "category": "other"
+  },
+  {
+    "name": "Sacha",
+    "slug": "sacha",
+    "file": "sacha.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Safari Pet Shop",
+    "slug": "safari-pet-shop",
+    "file": "safari-pet-shop.png",
+    "category": "other"
+  },
+  {
+    "name": "Sahmat",
+    "slug": "sahmat",
+    "file": "sahmat.png",
+    "category": "other"
+  },
+  {
+    "name": "Salt Fried Chicken",
+    "slug": "salt-fried-chicken",
+    "file": "salt-fried-chicken.png",
+    "category": "other"
+  },
+  {
+    "name": "Samsonite",
+    "slug": "samsonite",
+    "file": "samsonite.png",
+    "category": "other"
+  },
+  {
+    "name": "Samsung",
+    "slug": "samsung",
+    "file": "samsung.jpg",
+    "category": "electronics"
+  },
+  {
+    "name": "Sanat Galerisi Ressam",
+    "slug": "sanat-galerisi-ressam",
+    "file": "sanat-galerisi-ressam.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Sarar Woman",
+    "slug": "sarar-woman",
+    "file": "sarar-woman.png",
+    "category": "other"
+  },
+  {
+    "name": "Sarar",
+    "slug": "sarar",
+    "file": "sarar.png",
+    "category": "other"
+  },
+  {
+    "name": "Saray Muhallebicisi",
+    "slug": "saray-muhallebicisi",
+    "file": "saray-muhallebicisi.jpg",
+    "category": "food-drink"
+  },
+  {
+    "name": "Sarev",
+    "slug": "sarev",
+    "file": "sarev.png",
+    "category": "other"
+  },
+  {
+    "name": "Satranc Merkezi",
+    "slug": "satranc-merkezi",
+    "file": "satranc-merkezi.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Savas Doviz",
+    "slug": "savas-doviz",
+    "file": "savas-doviz.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Save The Duck",
+    "slug": "save-the-duck",
+    "file": "save-the-duck.png",
+    "category": "other"
+  },
+  {
+    "name": "Sbarro",
+    "slug": "sbarro",
+    "file": "sbarro.png",
+    "category": "other"
+  },
+  {
+    "name": "Scarves Accessories",
+    "slug": "scarves-accessories",
+    "file": "scarves-accessories.png",
+    "category": "other"
+  },
+  {
+    "name": "Schafer",
+    "slug": "schafer",
+    "file": "schafer.png",
+    "category": "other"
+  },
+  {
+    "name": "Secil Store Il Mio",
+    "slug": "secil-store-il-mio",
+    "file": "secil-store-il-mio.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Secil Store",
+    "slug": "secil-store",
+    "file": "secil-store.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Seckin Saat",
+    "slug": "seckin-saat",
+    "file": "seckin-saat.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Sems Design",
+    "slug": "sems-design",
+    "file": "sems-design.png",
+    "category": "other"
+  },
+  {
+    "name": "Senoz Kahve",
+    "slug": "senoz-kahve",
+    "file": "senoz-kahve.webp",
+    "category": "other"
+  },
+  {
+    "name": "Sepascharge Sarj Istasyonu",
+    "slug": "sepascharge-sarj-istasyonu",
+    "file": "sepascharge-sarj-istasyonu.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Sephora",
+    "slug": "sephora",
+    "file": "sephora.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Serpil Magazasi",
+    "slug": "serpil-magazasi",
+    "file": "serpil-magazasi.png",
+    "category": "other"
+  },
+  {
+    "name": "Setrms",
+    "slug": "setrms",
+    "file": "setrms.png",
+    "category": "other"
+  },
+  {
+    "name": "Shake Shack",
+    "slug": "shake-shack",
+    "file": "shake-shack.jpg",
+    "category": "food-drink"
+  },
+  {
+    "name": "Shakespeare S Bistro",
+    "slug": "shakespeare-s-bistro",
+    "file": "shakespeare-s-bistro.png",
+    "category": "other"
+  },
+  {
+    "name": "Shakespeare",
+    "slug": "shakespeare",
+    "file": "shakespeare.png",
+    "category": "other"
+  },
+  {
+    "name": "Shinning Guys Arac Yikama",
+    "slug": "shinning-guys-arac-yikama",
+    "file": "shinning-guys-arac-yikama.png",
+    "category": "other"
+  },
+  {
+    "name": "Shop Shoes",
+    "slug": "shop-shoes",
+    "file": "shop-shoes.png",
+    "category": "other"
+  },
+  {
+    "name": "Siemens",
+    "slug": "siemens",
+    "file": "siemens.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Sihir Dukkani",
+    "slug": "sihir-dukkani",
+    "file": "sihir-dukkani.png",
+    "category": "other"
+  },
+  {
+    "name": "Sihirli Pamuk Sekercim",
+    "slug": "sihirli-pamuk-sekercim",
+    "file": "sihirli-pamuk-sekercim.png",
+    "category": "other"
+  },
+  {
+    "name": "Silvian Heach Kids",
+    "slug": "silvian-heach-kids",
+    "file": "silvian-heach-kids.jpg",
+    "category": "kids"
+  },
+  {
+    "name": "Simit Sarayi",
+    "slug": "simit-sarayi",
+    "file": "simit-sarayi.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Sina Pirlanta",
+    "slug": "sina-pirlanta",
+    "file": "sina-pirlanta.png",
+    "category": "jewelry"
+  },
+  {
+    "name": "Sinema",
+    "slug": "sinema",
+    "file": "sinema.png",
+    "category": "other"
+  },
+  {
+    "name": "Siset Gumus",
+    "slug": "siset-gumus",
+    "file": "siset-gumus.jpg",
+    "category": "jewelry"
+  },
+  {
+    "name": "Siyah Inci",
+    "slug": "siyah-inci",
+    "file": "siyah-inci.png",
+    "category": "other"
+  },
+  {
+    "name": "Skechers",
+    "slug": "skechers",
+    "file": "skechers.png",
+    "category": "sports"
+  },
+  {
+    "name": "Smart Play",
+    "slug": "smart-play",
+    "file": "smart-play.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Smartplay",
+    "slug": "smartplay",
+    "file": "smartplay.png",
+    "category": "other"
+  },
+  {
+    "name": "Smile Teknik Servis",
+    "slug": "smile-teknik-servis",
+    "file": "smile-teknik-servis.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Sneakers",
+    "slug": "sneakers",
+    "file": "sneakers.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Sneaks Up",
+    "slug": "sneaks-up",
+    "file": "sneaks-up.png",
+    "category": "other"
+  },
+  {
+    "name": "Sneaksup Campus",
+    "slug": "sneaksup-campus",
+    "file": "sneaksup-campus.png",
+    "category": "other"
+  },
+  {
+    "name": "Snowpark",
+    "slug": "snowpark",
+    "file": "snowpark.png",
+    "category": "other"
+  },
+  {
+    "name": "So Chic",
+    "slug": "so-chic",
+    "file": "so-chic.jpg",
+    "category": "other"
+  },
+  {
+    "name": "So Minimall",
+    "slug": "so-minimall",
+    "file": "so-minimall.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Sole Sisters",
+    "slug": "sole-sisters",
+    "file": "sole-sisters.png",
+    "category": "other"
+  },
+  {
+    "name": "Solea",
+    "slug": "solea",
+    "file": "solea.png",
+    "category": "other"
+  },
+  {
+    "name": "South Hand Woven",
+    "slug": "south-hand-woven",
+    "file": "south-hand-woven.png",
+    "category": "other"
+  },
+  {
+    "name": "Sporjinal",
+    "slug": "sporjinal",
+    "file": "sporjinal.jpg",
+    "category": "sports"
+  },
+  {
+    "name": "Sport In Street",
+    "slug": "sport-in-street",
+    "file": "sport-in-street.jpg",
+    "category": "sports"
+  },
+  {
+    "name": "Sporthink",
+    "slug": "sporthink",
+    "file": "sporthink.png",
+    "category": "sports"
+  },
+  {
+    "name": "Sportive",
+    "slug": "sportive",
+    "file": "sportive.png",
+    "category": "sports"
+  },
+  {
+    "name": "Spx Mega",
+    "slug": "spx-mega",
+    "file": "spx-mega.png",
+    "category": "other"
+  },
+  {
+    "name": "Spx Pop Up",
+    "slug": "spx-pop-up",
+    "file": "spx-pop-up.png",
+    "category": "other"
+  },
+  {
+    "name": "Spx",
+    "slug": "spx",
+    "file": "spx.png",
+    "category": "other"
+  },
+  {
+    "name": "Starbucks",
+    "slug": "starbucks",
+    "file": "starbucks.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Starpark",
+    "slug": "starpark",
+    "file": "starpark.png",
+    "category": "other"
+  },
+  {
+    "name": "Stradivarius",
+    "slug": "stradivarius",
+    "file": "stradivarius.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Studio Fashion",
+    "slug": "studio-fashion",
+    "file": "studio-fashion.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Studio Kids",
+    "slug": "studio-kids",
+    "file": "studio-kids.png",
+    "category": "kids"
+  },
+  {
+    "name": "Style",
+    "slug": "style",
+    "file": "style.png",
+    "category": "other"
+  },
+  {
+    "name": "Subway",
+    "slug": "subway",
+    "file": "subway.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Sunglass Hut",
+    "slug": "sunglass-hut",
+    "file": "sunglass-hut.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Super Kids",
+    "slug": "super-kids",
+    "file": "super-kids.png",
+    "category": "kids"
+  },
+  {
+    "name": "Superstep",
+    "slug": "superstep",
+    "file": "superstep.png",
+    "category": "other"
+  },
+  {
+    "name": "Supplementler Com",
+    "slug": "supplementler-com",
+    "file": "supplementler-com.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Supplementler",
+    "slug": "supplementler",
+    "file": "supplementler.webp",
+    "category": "other"
+  },
+  {
+    "name": "Sur Yapi Antalya",
+    "slug": "sur-yapi-antalya",
+    "file": "sur-yapi-antalya.png",
+    "category": "other"
+  },
+  {
+    "name": "Sushi Spice",
+    "slug": "sushi-spice",
+    "file": "sushi-spice.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Sushico",
+    "slug": "sushico",
+    "file": "sushico.jpg",
+    "category": "food-drink"
+  },
+  {
+    "name": "Suvari",
+    "slug": "suvari",
+    "file": "suvari.png",
+    "category": "other"
+  },
+  {
+    "name": "Suwen",
+    "slug": "suwen",
+    "file": "suwen.png",
+    "category": "other"
+  },
+  {
+    "name": "Swarovski",
+    "slug": "swarovski",
+    "file": "swarovski.png",
+    "category": "jewelry"
+  },
+  {
+    "name": "Swatch",
+    "slug": "swatch",
+    "file": "swatch.jpg",
+    "category": "other"
+  },
+  {
+    "name": "T Pop Boba Tea",
+    "slug": "t-pop-boba-tea",
+    "file": "t-pop-boba-tea.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Tahin",
+    "slug": "tahin",
+    "file": "tahin.png",
+    "category": "other"
+  },
+  {
+    "name": "Takma Takma",
+    "slug": "takma-takma",
+    "file": "takma-takma.png",
+    "category": "other"
+  },
+  {
+    "name": "Taksi Duragi",
+    "slug": "taksi-duragi",
+    "file": "taksi-duragi.png",
+    "category": "other"
+  },
+  {
+    "name": "Tamer Tanca",
+    "slug": "tamer-tanca",
+    "file": "tamer-tanca.png",
+    "category": "other"
+  },
+  {
+    "name": "Tavuk Dunyasi",
+    "slug": "tavuk-dunyasi",
+    "file": "tavuk-dunyasi.png",
+    "category": "other"
+  },
+  {
+    "name": "Tavuk Land",
+    "slug": "tavuk-land",
+    "file": "tavuk-land.png",
+    "category": "other"
+  },
+  {
+    "name": "Tawook",
+    "slug": "tawook",
+    "file": "tawook.png",
+    "category": "other"
+  },
+  {
+    "name": "Tchibo",
+    "slug": "tchibo",
+    "file": "tchibo.png",
+    "category": "other"
+  },
+  {
+    "name": "Tea Shop",
+    "slug": "tea-shop",
+    "file": "tea-shop.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Teb Atm",
+    "slug": "teb-atm",
+    "file": "teb-atm.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Teb",
+    "slug": "teb",
+    "file": "teb.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Ted Baker",
+    "slug": "ted-baker",
+    "file": "ted-baker.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Tefal",
+    "slug": "tefal",
+    "file": "tefal.png",
+    "category": "other"
+  },
+  {
+    "name": "Tekno Klinik",
+    "slug": "tekno-klinik",
+    "file": "tekno-klinik.webp",
+    "category": "other"
+  },
+  {
+    "name": "Teknosa",
+    "slug": "teknosa",
+    "file": "teknosa.png",
+    "category": "electronics"
+  },
+  {
+    "name": "Teo Kuafor",
+    "slug": "teo-kuafor",
+    "file": "teo-kuafor.png",
+    "category": "other"
+  },
+  {
+    "name": "Tepe Doner",
+    "slug": "tepe-doner",
+    "file": "tepe-doner.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Tergan Deepo",
+    "slug": "tergan-deepo",
+    "file": "tergan-deepo.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Tergan",
+    "slug": "tergan",
+    "file": "tergan.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Terra Pizza",
+    "slug": "terra-pizza",
+    "file": "terra-pizza.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Terzi Busra",
+    "slug": "terzi-busra",
+    "file": "terzi-busra.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Terzi Gunay",
+    "slug": "terzi-gunay",
+    "file": "terzi-gunay.png",
+    "category": "other"
+  },
+  {
+    "name": "Terzi",
+    "slug": "terzi",
+    "file": "terzi.png",
+    "category": "other"
+  },
+  {
+    "name": "Terzicci",
+    "slug": "terzicci",
+    "file": "terzicci.jpg",
+    "category": "other"
+  },
+  {
+    "name": "The Art Of Bakery",
+    "slug": "the-art-of-bakery",
+    "file": "the-art-of-bakery.png",
+    "category": "fashion"
+  },
+  {
+    "name": "The Feri",
+    "slug": "the-feri",
+    "file": "the-feri.png",
+    "category": "other"
+  },
+  {
+    "name": "The Hunger",
+    "slug": "the-hunger",
+    "file": "the-hunger.png",
+    "category": "other"
+  },
+  {
+    "name": "The Moose Bay",
+    "slug": "the-moose-bay",
+    "file": "the-moose-bay.png",
+    "category": "other"
+  },
+  {
+    "name": "The She",
+    "slug": "the-she",
+    "file": "the-she.webp",
+    "category": "other"
+  },
+  {
+    "name": "Tiffany Tomato",
+    "slug": "tiffany-tomato",
+    "file": "tiffany-tomato.jpg",
+    "category": "jewelry"
+  },
+  {
+    "name": "Tirentii Kids Club",
+    "slug": "tirentii-kids-club",
+    "file": "tirentii-kids-club.png",
+    "category": "kids"
+  },
+  {
+    "name": "Tobacco Shop",
+    "slug": "tobacco-shop",
+    "file": "tobacco-shop.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Tobacco",
+    "slug": "tobacco",
+    "file": "tobacco.png",
+    "category": "other"
+  },
+  {
+    "name": "Toi Et Moi",
+    "slug": "toi-et-moi",
+    "file": "toi-et-moi.png",
+    "category": "other"
+  },
+  {
+    "name": "Tommy Hilfiger",
+    "slug": "tommy-hilfiger",
+    "file": "tommy-hilfiger.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Torium Eczane",
+    "slug": "torium-eczane",
+    "file": "torium-eczane.png",
+    "category": "other"
+  },
+  {
+    "name": "Torium Sahne",
+    "slug": "torium-sahne",
+    "file": "torium-sahne.png",
+    "category": "other"
+  },
+  {
+    "name": "Toru Bowling",
+    "slug": "toru-bowling",
+    "file": "toru-bowling.png",
+    "category": "other"
+  },
+  {
+    "name": "Toyzshop",
+    "slug": "toyzshop",
+    "file": "toyzshop.webp",
+    "category": "kids"
+  },
+  {
+    "name": "Toyzz Shop",
+    "slug": "toyzz-shop",
+    "file": "toyzz-shop.png",
+    "category": "kids"
+  },
+  {
+    "name": "Traditional Old Bazaar",
+    "slug": "traditional-old-bazaar",
+    "file": "traditional-old-bazaar.png",
+    "category": "other"
+  },
+  {
+    "name": "Trink Sistem Ve Gayrimenkul",
+    "slug": "trink-sistem-ve-gayrimenkul",
+    "file": "trink-sistem-ve-gayrimenkul.png",
+    "category": "other"
+  },
+  {
+    "name": "Trugo Sarj Istasyonu",
+    "slug": "trugo-sarj-istasyonu",
+    "file": "trugo-sarj-istasyonu.png",
+    "category": "other"
+  },
+  {
+    "name": "Trunk Co",
+    "slug": "trunk-co",
+    "file": "trunk-co.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Ts Club",
+    "slug": "ts-club",
+    "file": "ts-club.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Tuck Cafe",
+    "slug": "tuck-cafe",
+    "file": "tuck-cafe.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Tudors",
+    "slug": "tudors",
+    "file": "tudors.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Tugba Giyim",
+    "slug": "tugba-giyim",
+    "file": "tugba-giyim.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Tugba Venn",
+    "slug": "tugba-venn",
+    "file": "tugba-venn.png",
+    "category": "other"
+  },
+  {
+    "name": "Tugba",
+    "slug": "tugba",
+    "file": "tugba.png",
+    "category": "other"
+  },
+  {
+    "name": "Turk Telekom",
+    "slug": "turk-telekom",
+    "file": "turk-telekom.png",
+    "category": "other"
+  },
+  {
+    "name": "Turkcell",
+    "slug": "turkcell",
+    "file": "turkcell.png",
+    "category": "other"
+  },
+  {
+    "name": "Twigy",
+    "slug": "twigy",
+    "file": "twigy.png",
+    "category": "other"
+  },
+  {
+    "name": "Twist",
+    "slug": "twist",
+    "file": "twist.png",
+    "category": "fashion"
+  },
+  {
+    "name": "U S Polo Assn Shoes Bags",
+    "slug": "u-s-polo-assn-shoes-bags",
+    "file": "u-s-polo-assn-shoes-bags.png",
+    "category": "fashion"
+  },
+  {
+    "name": "U S Polo Assn",
+    "slug": "u-s-polo-assn",
+    "file": "u-s-polo-assn.png",
+    "category": "fashion"
+  },
+  {
+    "name": "U S Polo Kids",
+    "slug": "u-s-polo-kids",
+    "file": "u-s-polo-kids.png",
+    "category": "fashion"
+  },
+  {
+    "name": "U1 Coffee",
+    "slug": "u1-coffee",
+    "file": "u1-coffee.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Ucretli Puset Cocuk Arabalari",
+    "slug": "ucretli-puset-cocuk-arabalari",
+    "file": "ucretli-puset-cocuk-arabalari.webp",
+    "category": "kids"
+  },
+  {
+    "name": "Uki",
+    "slug": "uki",
+    "file": "uki.png",
+    "category": "other"
+  },
+  {
+    "name": "Under Armour",
+    "slug": "under-armour",
+    "file": "under-armour.png",
+    "category": "sports"
+  },
+  {
+    "name": "United Colors Of Benetton",
+    "slug": "united-colors-of-benetton",
+    "file": "united-colors-of-benetton.png",
+    "category": "other"
+  },
+  {
+    "name": "Us Polo",
+    "slug": "us-polo",
+    "file": "us-polo.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Usta Donerci",
+    "slug": "usta-donerci",
+    "file": "usta-donerci.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Utopian",
+    "slug": "utopian",
+    "file": "utopian.png",
+    "category": "other"
+  },
+  {
+    "name": "Uzak Isiklar",
+    "slug": "uzak-isiklar",
+    "file": "uzak-isiklar.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Uzay Pastasnesi",
+    "slug": "uzay-pastasnesi",
+    "file": "uzay-pastasnesi.png",
+    "category": "other"
+  },
+  {
+    "name": "Vakko Boutique",
+    "slug": "vakko-boutique",
+    "file": "vakko-boutique.jpg",
+    "category": "fashion"
+  },
+  {
+    "name": "Vakko",
+    "slug": "vakko",
+    "file": "vakko.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Vakkorama",
+    "slug": "vakkorama",
+    "file": "vakkorama.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Valmenti",
+    "slug": "valmenti",
+    "file": "valmenti.png",
+    "category": "other"
+  },
+  {
+    "name": "Vatan Bilgisayar",
+    "slug": "vatan-bilgisayar",
+    "file": "vatan-bilgisayar.png",
+    "category": "electronics"
+  },
+  {
+    "name": "Vatan",
+    "slug": "vatan",
+    "file": "vatan.png",
+    "category": "electronics"
+  },
+  {
+    "name": "Vels",
+    "slug": "vels",
+    "file": "vels.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Venito",
+    "slug": "venito",
+    "file": "venito.png",
+    "category": "other"
+  },
+  {
+    "name": "Venus Pirlanta",
+    "slug": "venus-pirlanta",
+    "file": "venus-pirlanta.png",
+    "category": "jewelry"
+  },
+  {
+    "name": "Vestel",
+    "slug": "vestel",
+    "file": "vestel.png",
+    "category": "electronics"
+  },
+  {
+    "name": "Vialli Silver",
+    "slug": "vialli-silver",
+    "file": "vialli-silver.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Vicco",
+    "slug": "vicco",
+    "file": "vicco.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Victoria S Secret",
+    "slug": "victoria-s-secret",
+    "file": "victoria-s-secret.png",
+    "category": "other"
+  },
+  {
+    "name": "Vision Optik",
+    "slug": "vision-optik",
+    "file": "vision-optik.jpg",
+    "category": "optician"
+  },
+  {
+    "name": "Visne Magazacilik",
+    "slug": "visne-magazacilik",
+    "file": "visne-magazacilik.png",
+    "category": "other"
+  },
+  {
+    "name": "Viyana Kahvesi",
+    "slug": "viyana-kahvesi",
+    "file": "viyana-kahvesi.png",
+    "category": "other"
+  },
+  {
+    "name": "Vodafone",
+    "slug": "vodafone",
+    "file": "vodafone.png",
+    "category": "other"
+  },
+  {
+    "name": "Volta Motor",
+    "slug": "volta-motor",
+    "file": "volta-motor.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Von Alp Pet Shop",
+    "slug": "von-alp-pet-shop",
+    "file": "von-alp-pet-shop.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Vonalp Pet",
+    "slug": "vonalp-pet",
+    "file": "vonalp-pet.png",
+    "category": "other"
+  },
+  {
+    "name": "W Collection",
+    "slug": "w-collection",
+    "file": "w-collection.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Waffle Art",
+    "slug": "waffle-art",
+    "file": "waffle-art.webp",
+    "category": "food-drink"
+  },
+  {
+    "name": "Wagamama",
+    "slug": "wagamama",
+    "file": "wagamama.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Watsons",
+    "slug": "watsons",
+    "file": "watsons.png",
+    "category": "beauty"
+  },
+  {
+    "name": "Wattarya Sarj Istasyonu",
+    "slug": "wattarya-sarj-istasyonu",
+    "file": "wattarya-sarj-istasyonu.png",
+    "category": "other"
+  },
+  {
+    "name": "Way Of Silver",
+    "slug": "way-of-silver",
+    "file": "way-of-silver.png",
+    "category": "other"
+  },
+  {
+    "name": "Wessi",
+    "slug": "wessi",
+    "file": "wessi.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Xintima",
+    "slug": "xintima",
+    "file": "xintima.png",
+    "category": "other"
+  },
+  {
+    "name": "Yali Spor",
+    "slug": "yali-spor",
+    "file": "yali-spor.png",
+    "category": "sports"
+  },
+  {
+    "name": "Yapikredi Atm",
+    "slug": "yapikredi-atm",
+    "file": "yapikredi-atm.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Yapikredi",
+    "slug": "yapikredi",
+    "file": "yapikredi.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Yargici",
+    "slug": "yargici",
+    "file": "yargici.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Yasar Kardesler",
+    "slug": "yasar-kardesler",
+    "file": "yasar-kardesler.png",
+    "category": "other"
+  },
+  {
+    "name": "Yatas",
+    "slug": "yatas",
+    "file": "yatas.png",
+    "category": "other"
+  },
+  {
+    "name": "Yatsan",
+    "slug": "yatsan",
+    "file": "yatsan.png",
+    "category": "other"
+  },
+  {
+    "name": "Yenilio",
+    "slug": "yenilio",
+    "file": "yenilio.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Yenza Saat",
+    "slug": "yenza-saat",
+    "file": "yenza-saat.png",
+    "category": "other"
+  },
+  {
+    "name": "Yesil Optik",
+    "slug": "yesil-optik",
+    "file": "yesil-optik.jpg",
+    "category": "optician"
+  },
+  {
+    "name": "Yilmaz Optik",
+    "slug": "yilmaz-optik",
+    "file": "yilmaz-optik.png",
+    "category": "optician"
+  },
+  {
+    "name": "Yk Car",
+    "slug": "yk-car",
+    "file": "yk-car.png",
+    "category": "other"
+  },
+  {
+    "name": "Ykm",
+    "slug": "ykm",
+    "file": "ykm.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Yves Rocher",
+    "slug": "yves-rocher",
+    "file": "yves-rocher.png",
+    "category": "other"
+  },
+  {
+    "name": "Zara Home",
+    "slug": "zara-home",
+    "file": "zara-home.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Zara",
+    "slug": "zara",
+    "file": "zara.png",
+    "category": "fashion"
+  },
+  {
+    "name": "Zen Diamond",
+    "slug": "zen-diamond",
+    "file": "zen-diamond.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Zen Pirlanta",
+    "slug": "zen-pirlanta",
+    "file": "zen-pirlanta.jpg",
+    "category": "jewelry"
+  },
+  {
+    "name": "Zes Sarj Istasyonu",
+    "slug": "zes-sarj-istasyonu",
+    "file": "zes-sarj-istasyonu.png",
+    "category": "other"
+  },
+  {
+    "name": "Zey Sport",
+    "slug": "zey-sport",
+    "file": "zey-sport.jpg",
+    "category": "sports"
+  },
+  {
+    "name": "Zeynel Muhallebicisi",
+    "slug": "zeynel-muhallebicisi",
+    "file": "zeynel-muhallebicisi.png",
+    "category": "food-drink"
+  },
+  {
+    "name": "Zeynep Ceyiz",
+    "slug": "zeynep-ceyiz",
+    "file": "zeynep-ceyiz.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Ziraat Bankasi",
+    "slug": "ziraat-bankasi",
+    "file": "ziraat-bankasi.jpg",
+    "category": "bank-atm"
+  },
+  {
+    "name": "Ziyafe Kayseri Mutfagi",
+    "slug": "ziyafe-kayseri-mutfagi",
+    "file": "ziyafe-kayseri-mutfagi.jpg",
+    "category": "food-drink"
+  },
+  {
+    "name": "Zsa Zsa Zsu",
+    "slug": "zsa-zsa-zsu",
+    "file": "zsa-zsa-zsu.png",
+    "category": "other"
+  },
+  {
+    "name": "Zuhre",
+    "slug": "zuhre",
+    "file": "zuhre.jpg",
+    "category": "other"
+  },
+  {
+    "name": "Zuum",
+    "slug": "zuum",
+    "file": "zuum.png",
+    "category": "other"
+  }
+]
