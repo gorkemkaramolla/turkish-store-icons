@@ -1,40 +1,46 @@
-# Contributing
+# Contributing / Katkıda Bulunma
 
 Thanks for helping grow this collection!
+Bu koleksiyonu büyütmeye yardımcı olduğunuz için teşekkürler!
 
-## How to Add a New Brand Icon
+---
 
-1. **Prepare the image**
-   - Format: PNG preferred (JPG/WEBP accepted)
-   - Filename: lowercase, words separated by hyphens — e.g. `brand-name.png`
-   - Minimum size: 200×200px
-   - Transparent background recommended for PNG
+## How to Add a New Brand Icon / Yeni Marka İkonu Nasıl Eklenir
 
-2. **Add the file**
-   - Place it in the `icons/` folder
+1. **Prepare the image / Görseli hazırlayın**
+   - Format: PNG preferred (JPG/WEBP accepted) / Format: PNG tercih edilir (JPG/WEBP kabul edilir)
+   - Filename: lowercase, words separated by hyphens — e.g. `brand-name.png` / Dosya adı: küçük harf, kelimeler tire ile ayrılmış — örn. `marka-adi.png`
+   - Minimum size: 200×200px / Minimum boyut: 200×200px
+   - Transparent background recommended for PNG / PNG için şeffaf arka plan önerilir
 
-3. **Update the dataset**
-   - Open `dataset/brands.json`
-   - Add a new entry (keep the array sorted alphabetically by `slug`):
+2. **Add the file / Dosyayı ekleyin**
+   - Place it in the `icons/` folder / `icons/` klasörüne koyun
+
+3. **Update the dataset / Veri setini güncelleyin**
+   - Open `dataset/brands.json` / `dataset/brands.json` dosyasını açın
+   - Add a new entry, keep the array sorted alphabetically by `slug` / `slug` alanına göre alfabetik sırada yeni bir kayıt ekleyin:
 
    ```json
    {
-     "name": "Brand Name",
-     "slug": "brand-name",
-     "file": "brand-name.png",
+     "name": "Marka Adı",
+     "slug": "marka-adi",
+     "file": "marka-adi.png",
      "category": "fashion"
    }
    ```
 
-   Available categories: `supermarket`, `fashion`, `food-drink`, `electronics`, `jewelry`, `sports`, `kids`, `beauty`, `optician`, `home`, `bank-atm`, `other`
+   Available categories / Mevcut kategoriler:
+   `supermarket` · `fashion` · `food-drink` · `electronics` · `jewelry` · `sports` · `kids` · `beauty` · `optician` · `home` · `bank-atm` · `other`
 
-4. **Open a Pull Request**
-   - Title: `Add [Brand Name] icon`
-   - That's it!
+4. **Open a Pull Request / Pull Request açın**
+   - Title / Başlık: `Add [Brand Name] icon`
+   - That's it! / Hepsi bu kadar!
 
-## Naming Conventions
+---
 
-| ✅ Good | ❌ Bad |
+## Naming Conventions / İsimlendirme Kuralları
+
+| ✅ Good / Doğru | ❌ Bad / Yanlış |
 |---------|--------|
 | `migros.png` | `Migros.PNG` |
 | `shake-shack.png` | `shakeshack.png` |
